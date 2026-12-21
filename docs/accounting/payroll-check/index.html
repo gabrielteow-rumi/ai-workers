@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free AI Payroll Checker: One wrong overtime figure, and the whole payroll is wrong.</title>
+<meta name="description" content="Your AI Payroll Checker reads the draft payroll and the timesheets, recomputes every line against your pay rules, and flags what is off before anyone is paid. You review the list and approve.">
+<meta property="og:title" content="Free AI Payroll Checker"><meta property="og:image" content="../../assets/rumi-logo.png">
+<link rel="icon" href="../../assets/rumi-mark.png"><link rel="stylesheet" href="../../assets/site.css"></head><body>
+<div class="wrap">
+<nav><a href="../../"><img src="../../assets/rumi-logo.png" alt="RUMI"></a><span class="sp"></span><a class="gh" href="https://github.com/gabrielteow-rumi/ai-workers">★ Star on GitHub</a></nav>
+<header>
+ <span class="eyebrow">Free AI worker · <a href="../../#accounting" style="color:inherit">Accounting firm</a></span>
+ <h1>One wrong overtime figure, and the whole <span class="k">payroll</span> is wrong.</h1>
+ <p class="lead">Your AI Payroll Checker reads the draft payroll and the timesheets, recomputes every line against your pay rules, and flags what is off before anyone is paid. You review the list and approve.</p>
+ <div class="row"><a class="btn" href="#get">Get the worker →</a><a class="btn ghost" href="#test">Try it on the sample pack</a></div>
+</header>
+<section><h2>Here's how it works</h2><div class="steps" style="margin-top:22px"><div class="card"><h3>Reads the timesheets</h3><p class="note" style="margin:0">It takes your draft payroll, the timesheets and your pay rules.</p></div><div class="card"><h3>Checks every line</h3><p class="note" style="margin:0">It recomputes overtime, allowances, leave and deductions against your rules.</p></div><div class="card"><h3>Flags what&#x27;s off</h3><p class="note" style="margin:0">You get the numbers side by side and the corrected figure, then you approve.</p></div></div></section>
+<section><h2>What it catches</h2><div class="grid" style="margin-top:18px"><div class="card"><span class="tag r">Wrong OT pay</span><p style="margin:10px 0 0">Overtime pay that doesn&#x27;t equal the hours times your rate.</p></div><div class="card"><span class="tag r">OT hours</span><p style="margin:10px 0 0">Overtime hours in payroll that don&#x27;t match the timesheet.</p></div><div class="card"><span class="tag y">Allowance</span><p style="margin:10px 0 0">An allowance paid to someone who isn&#x27;t eligible for it.</p></div><div class="card"><span class="tag y">Unpaid leave</span><p style="margin:10px 0 0">Unpaid leave days that were never deducted.</p></div><div class="card"><span class="tag y">Part-month staff</span><p style="margin:10px 0 0">New joiners and leavers who weren&#x27;t pro-rated.</p></div><div class="card"><span class="tag g">Clean lines</span><p style="margin:10px 0 0">Everyone who passes every check, ready for you to approve.</p></div></div></section>
+<section id="get"><h2>Get the worker</h2><p class="lead">Pick the AI you already use.</p>
+ <div class="tabs" role="tablist"><button role="tab" data-t="claude" aria-selected="true">Claude</button><button role="tab" data-t="chatgpt" aria-selected="false">ChatGPT</button><button role="tab" data-t="codex" aria-selected="false">Codex</button><button role="tab" data-t="grok" aria-selected="false">Grok</button><button role="tab" data-t="prompt" aria-selected="false">Any AI chat</button></div>
+ <div class="card"><div class="pane on" data-p="claude"><h3>Claude</h3><ol><li><b>Easiest:</b> in claude.ai, create a <b>Project</b> called "AI Payroll Checker". Copy the text below and paste it into the Project's instructions.</li>
+   <li><b>Or as a Skill:</b> <a href="ai-payroll-checker-claude-skill.zip">download the skill zip</a>, then upload it in Claude's settings under Skills. In Claude Code, unzip it into <code>.claude/skills/</code>.</li>
+   <li>Start a chat in the Project, attach your draft payroll, timesheets and pay rules, and say "check this month&#x27;s payroll".</li></ol></div><div class="pane" data-p="chatgpt"><h3>ChatGPT</h3><ol><li>Go to <b>GPTs → Create → Configure</b>. Name it "AI Payroll Checker".</li>
+   <li>Copy the text below and paste it into <b>Instructions</b>. Save.</li>
+   <li>Open your new GPT, attach your draft payroll, timesheets and pay rules, and say "check this month&#x27;s payroll".</li></ol>
+   <p class="note">Making a custom GPT needs a paid ChatGPT plan. On the free plan, use the "Any AI chat" tab instead.</p><ol style="display:none"></ol></div><div class="pane" data-p="codex"><h3>Codex</h3><ol><li>Put your draft payroll, timesheets and pay rules in one folder.</li>
+   <li>Copy the text below into a file called <code>AGENTS.md</code> in that folder.</li>
+   <li>Open Codex in the folder and say "check this month&#x27;s payroll".</li></ol></div><div class="pane" data-p="grok"><h3>Grok</h3><ol><li>In Grok, create a new <b>Project</b> called "AI Payroll Checker".</li>
+   <li>Copy the text below and paste it into the Project's instructions.</li>
+   <li>Upload your draft payroll, timesheets and pay rules, and say "check this month&#x27;s payroll".</li></ol></div><div class="pane" data-p="prompt"><h3>Any AI chat</h3><ol><li>Open a new chat in any AI tool.</li>
+   <li>Copy the text below and send it as your first message.</li>
+   <li>When it replies "Ready", send your draft payroll, timesheets and pay rules.</li></ol></div><div class="copy"><pre id="code">Loading…</pre><button class="btn" id="copybtn">Copy</button></div></div>
+</section>
+<section id="test"><h2>Test it before you trust it</h2><p class="lead">A made-up December 2026 payroll for 10 employees, with timesheets, pay rules and an answer key. The contribution rate in it is a practice rate, not an official one.</p>
+ <div class="row"><a class="btn" href="ai-payroll-checker-sample-pack.zip">Download the sample pack</a></div>
+ <div class="card"><p class="eyebrow" style="margin:0 0 12px">What your AI should hand back</p>
+  <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px"><div><div class="money" style="color:var(--ink)">10</div><span class="note">employees checked</span></div><div><div class="money" style="color:var(--green)">6</div><span class="note">correct</span></div><div><div class="money" style="color:var(--red)">4</div><span class="note">flagged · RM 370.13 off</span></div></div>
+  <table><thead><tr><th>Employee</th><th>Line</th><th>Payroll says</th><th>Should be</th></tr></thead><tbody><tr><td>Dewi</td><td>OT pay (12 hrs)</td><td>RM 165.00</td><td>RM 247.50</td></tr><tr><td>Emir</td><td>OT hours</td><td>8 hrs</td><td>6 hrs</td></tr><tr><td>Emir</td><td>OT pay</td><td>RM 255.00</td><td>RM 191.25</td></tr><tr><td>Farah</td><td>Transport allowance</td><td>RM 150.00</td><td>RM 0.00</td></tr><tr><td>Gopal</td><td>Unpaid leave (2 days)</td><td>RM 0.00</td><td>RM 280.00</td></tr><tr><td>Gopal</td><td>Net pay</td><td>RM 3,411.00</td><td>RM 3,159.00</td></tr></tbody></table>
+  <p class="note" style="margin:14px 0 0">Sample data only, made up for practice. Before you upload real company data to any AI tool, check your company's data rules.</p></div>
+</section>
+<section><h2>Want it to run by itself?</h2><p class="lead">With this guide, <b>you</b> still collect the files and press go every time. A worker that runs every day with no one managing it also needs:</p>
+ <div class="grid" style="margin:18px 0"><div class="card"><h3>Runs before pay day</h3><p class="note" style="margin:0">It checks the draft payroll automatically, a few days before it is paid.</p></div><div class="card"><h3>Reads your files itself</h3><p class="note" style="margin:0">It picks up the payroll export and timesheets from a shared folder.</p></div><div class="card"><h3>Emails you the flags</h3><p class="note" style="margin:0">You get one short list of what is off, with the corrected figures.</p></div><div class="card"><h3>Asks HR the questions</h3><p class="note" style="margin:0">It drafts the follow-up notes for HR to send.</p></div><div class="card"><h3>Waits for LOCK</h3><p class="note" style="margin:0">Nothing is approved until you reply LOCK.</p></div><div class="card"><h3>Keeps a monthly log</h3><p class="note" style="margin:0">Each month&#x27;s flags are saved so you can see patterns over time.</p></div></div>
+ <div class="row"><a class="btn" href="https://www.rumigroup.co">Let RUMI run it for you →</a><a class="btn ghost" href="https://github.com/gabrielteow-rumi/ai-workers/blob/main/docs/autopilot.md">The full list</a></div>
+</section>
+<footer><img src="../../assets/rumi-mark.png" alt=""><span>Made by <a href="https://www.rumigroup.co">RUMI</a>. Free and MIT licensed. <a href="https://github.com/gabrielteow-rumi/ai-workers">If it helped, a ⭐ on GitHub helps others find it.</a></span></footer>
+</div>
+<script src="data.js"></script>
+<script>
+const F=window.WORKER.formats; const code=document.getElementById("code"), btn=document.getElementById("copybtn");
+function show(t){document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));document.querySelectorAll(".pane").forEach(p=>p.classList.toggle("on",p.dataset.p===t));code.textContent=F[t==="claude"?"chatgpt":t];btn.textContent="Copy";}
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>show(b.dataset.t));
+btn.onclick=async()=>{try{await navigator.clipboard.writeText(code.textContent)}catch(e){const r=document.createRange();r.selectNodeContents(code);getSelection().removeAllRanges();getSelection().addRange(r);document.execCommand("copy")}btn.textContent="Copied ✓";};
+show("claude");
+</script></body></html>

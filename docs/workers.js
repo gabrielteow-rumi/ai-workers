@@ -16,21 +16,21 @@ window.CATALOG = [
     "title": "Overdue invoice chaser",
     "hook": "RM 48,000 is sitting in your clients' pockets, not yours.",
     "keyword": "INVOICE",
-    "ready": false
+    "ready": true
    },
    {
     "slug": "bank-reconciliation",
     "title": "Bank reconciliation",
     "hook": "It's 11 pm and the bank still doesn't match the books by RM 312.",
     "keyword": "RECON",
-    "ready": false
+    "ready": true
    },
    {
     "slug": "payroll-check",
     "title": "Payroll check",
     "hook": "One wrong overtime figure, and the whole payroll is wrong.",
     "keyword": "PAYROLL",
-    "ready": false
+    "ready": true
    }
   ]
  },

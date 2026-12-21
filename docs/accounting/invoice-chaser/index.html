@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free AI Invoice Chaser: Your clients are holding your money. Get it back with one tap.</title>
+<meta name="description" content="It finds every overdue invoice, matches the payments you already received, and drafts a polite reminder for each customer in your tone. You read them and tap send.">
+<meta property="og:title" content="Free AI Invoice Chaser"><meta property="og:image" content="../../assets/rumi-logo.png">
+<link rel="icon" href="../../assets/rumi-mark.png"><link rel="stylesheet" href="../../assets/site.css"></head><body>
+<div class="wrap">
+<nav><a href="../../"><img src="../../assets/rumi-logo.png" alt="RUMI"></a><span class="sp"></span><a class="gh" href="https://github.com/gabrielteow-rumi/ai-workers">★ Star on GitHub</a></nav>
+<header>
+ <span class="eyebrow">Free AI worker · <a href="../../#accounting" style="color:inherit">Accounting firm</a></span>
+ <h1>Your clients are holding your money. Get it back with one <span class="k">tap</span>.</h1>
+ <p class="lead">It finds every overdue invoice, matches the payments you already received, and drafts a polite reminder for each customer in your tone. You read them and tap send.</p>
+ <div class="row"><a class="btn" href="#get">Get the worker →</a><a class="btn ghost" href="#test">Try it on the sample pack</a></div>
+</header>
+<section><h2>Here's how it works</h2><div class="steps" style="margin-top:22px"><div class="card"><h3>Finds overdue invoices</h3><p class="note" style="margin:0">Reads your invoice list and payments, and works out what is really still unpaid.</p></div><div class="card"><h3>Drafts polite reminders</h3><p class="note" style="margin:0">One message per customer, friendly, firm or final, in your tone.</p></div><div class="card"><h3>You tap send</h3><p class="note" style="margin:0">Nothing goes out until you approve it.</p></div></div></section>
+<section><h2>What it handles</h2><div class="grid" style="margin-top:18px"><div class="card"><span class="tag g">Part payments</span><p style="margin:10px 0 0">Chases only the balance and says thank you for what was already paid.</p></div><div class="card"><span class="tag r">Final notice</span><p style="margin:10px 0 0">Customers 45 days or more overdue get a calm, serious final notice.</p></div><div class="card"><span class="tag y">Disputed</span><p style="margin:10px 0 0">Disputed invoices are held back for you instead of being chased.</p></div><div class="card"><span class="tag y">Do not chase</span><p style="margin:10px 0 0">Customers on your do-not-chase list never get a message.</p></div><div class="card"><span class="tag y">Unmatched payment</span><p style="margin:10px 0 0">A payment that matches no invoice is flagged, never guessed.</p></div><div class="card"><span class="tag g">Not yet due</span><p style="margin:10px 0 0">Invoices that are not due yet are left alone and never mentioned.</p></div></div></section>
+<section id="get"><h2>Get the worker</h2><p class="lead">Pick the AI you already use.</p>
+ <div class="tabs" role="tablist"><button role="tab" data-t="claude" aria-selected="true">Claude</button><button role="tab" data-t="chatgpt" aria-selected="false">ChatGPT</button><button role="tab" data-t="codex" aria-selected="false">Codex</button><button role="tab" data-t="grok" aria-selected="false">Grok</button><button role="tab" data-t="prompt" aria-selected="false">Any AI chat</button></div>
+ <div class="card"><div class="pane on" data-p="claude"><h3>Claude</h3><ol><li><b>Easiest:</b> in claude.ai, create a <b>Project</b> called "AI Invoice Chaser". Copy the text below and paste it into the Project's instructions.</li>
+   <li><b>Or as a Skill:</b> <a href="ai-invoice-chaser-claude-skill.zip">download the skill zip</a>, then upload it in Claude's settings under Skills. In Claude Code, unzip it into <code>.claude/skills/</code>.</li>
+   <li>Start a chat in the Project, attach your invoice list, payments and chasing rules, and say "chase my overdue invoices".</li></ol></div><div class="pane" data-p="chatgpt"><h3>ChatGPT</h3><ol><li>Go to <b>GPTs → Create → Configure</b>. Name it "AI Invoice Chaser".</li>
+   <li>Copy the text below and paste it into <b>Instructions</b>. Save.</li>
+   <li>Open your new GPT, attach your invoice list, payments and chasing rules, and say "chase my overdue invoices".</li></ol>
+   <p class="note">Making a custom GPT needs a paid ChatGPT plan. On the free plan, use the "Any AI chat" tab instead.</p><ol style="display:none"></ol></div><div class="pane" data-p="codex"><h3>Codex</h3><ol><li>Put your invoice list, payments and chasing rules in one folder.</li>
+   <li>Copy the text below into a file called <code>AGENTS.md</code> in that folder.</li>
+   <li>Open Codex in the folder and say "chase my overdue invoices".</li></ol></div><div class="pane" data-p="grok"><h3>Grok</h3><ol><li>In Grok, create a new <b>Project</b> called "AI Invoice Chaser".</li>
+   <li>Copy the text below and paste it into the Project's instructions.</li>
+   <li>Upload your invoice list, payments and chasing rules, and say "chase my overdue invoices".</li></ol></div><div class="pane" data-p="prompt"><h3>Any AI chat</h3><ol><li>Open a new chat in any AI tool.</li>
+   <li>Copy the text below and send it as your first message.</li>
+   <li>When it replies "Ready", send your invoice list, payments and chasing rules.</li></ol></div><div class="copy"><pre id="code">Loading…</pre><button class="btn" id="copybtn">Copy</button></div></div>
+</section>
+<section id="test"><h2>Test it before you trust it</h2><p class="lead">A made-up pack with 12 invoices, 1 credit note, 5 payments and a set of chasing rules, plus an answer key so you can check the result.</p>
+ <div class="row"><a class="btn" href="ai-invoice-chaser-sample-pack.zip">Download the sample pack</a></div>
+ <div class="card"><p class="eyebrow" style="margin:0 0 12px">What your AI should hand back</p>
+  <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px"><div><div class="money" style="color:var(--ink)">12</div><span class="note">invoices checked</span></div><div><div class="money" style="color:var(--green)">5</div><span class="note">customers to chase · RM 35,100</span></div><div><div class="money" style="color:var(--red)">2</div><span class="note">held for you · RM 12,900</span></div></div>
+  <table><thead><tr><th>Invoice</th><th>Amount</th><th>Stage</th><th>Why</th></tr></thead><tbody><tr><td>INV-1041</td><td>RM 8,200.00</td><td>Final notice</td><td>74 days overdue</td></tr><tr><td>INV-1049</td><td>RM 10,000.00</td><td>Final notice</td><td>52 days overdue, RM 2,000 already paid</td></tr><tr><td>INV-1052</td><td>RM 4,600.00</td><td>Firm</td><td>39 days overdue</td></tr><tr><td>INV-1060</td><td>RM 1,650.00</td><td>Friendly</td><td>3 days overdue</td></tr><tr><td>INV-1055</td><td>RM 6,300.00</td><td>Held back</td><td>Disputed, you decide</td></tr><tr><td>INV-1044</td><td>RM 6,600.00</td><td>Held back</td><td>On your do-not-chase list</td></tr></tbody></table>
+  <p class="note" style="margin:14px 0 0">Sample data only, made up for practice. Before you upload real company data to any AI tool, check your company's data rules.</p></div>
+</section>
+<section><h2>Want it to run by itself?</h2><p class="lead">With this guide, <b>you</b> still collect the files and press go every time. A worker that runs every day with no one managing it also needs:</p>
+ <div class="grid" style="margin:18px 0"><div class="card"><h3>Daily check</h3><p class="note" style="margin:0">Looks at your invoice list every morning for newly overdue invoices.</p></div><div class="card"><h3>Reads new payments</h3><p class="note" style="margin:0">Matches fresh bank credits so paid invoices drop off the list.</p></div><div class="card"><h3>Drafts the reminders</h3><p class="note" style="margin:0">Prepares the right message for each customer.</p></div><div class="card"><h3>Sends you the list</h3><p class="note" style="margin:0">Delivers the drafts to you on WhatsApp or email.</p></div><div class="card"><h3>You approve</h3><p class="note" style="margin:0">Nothing is sent until you reply SEND.</p></div><div class="card"><h3>Keeps the record</h3><p class="note" style="margin:0">Logs who was chased, when, and at which stage.</p></div></div>
+ <div class="row"><a class="btn" href="https://www.rumigroup.co">Let RUMI run it for you →</a><a class="btn ghost" href="https://github.com/gabrielteow-rumi/ai-workers/blob/main/docs/autopilot.md">The full list</a></div>
+</section>
+<footer><img src="../../assets/rumi-mark.png" alt=""><span>Made by <a href="https://www.rumigroup.co">RUMI</a>. Free and MIT licensed. <a href="https://github.com/gabrielteow-rumi/ai-workers">If it helped, a ⭐ on GitHub helps others find it.</a></span></footer>
+</div>
+<script src="data.js"></script>
+<script>
+const F=window.WORKER.formats; const code=document.getElementById("code"), btn=document.getElementById("copybtn");
+function show(t){document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));document.querySelectorAll(".pane").forEach(p=>p.classList.toggle("on",p.dataset.p===t));code.textContent=F[t==="claude"?"chatgpt":t];btn.textContent="Copy";}
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>show(b.dataset.t));
+btn.onclick=async()=>{try{await navigator.clipboard.writeText(code.textContent)}catch(e){const r=document.createRange();r.selectNodeContents(code);getSelection().removeAllRanges();getSelection().addRange(r);document.execCommand("copy")}btn.textContent="Copied ✓";};
+show("claude");
+</script></body></html>

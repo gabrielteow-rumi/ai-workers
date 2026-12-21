@@ -9,7 +9,7 @@ One source file per worker (workers/<industry>/<job>/worker.md) becomes:
 
 Run:  python tools/build.py
 """
-import json, re, shutil, zipfile
+import json, re, shutil, sys, zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -57,6 +57,10 @@ def build(worker_dir):
                 z.write(p, Path("sample-pack") / p.relative_to(worker_dir / "samples"))
     with zipfile.ZipFile(site / f"{name}-claude-skill.zip", "w", zipfile.ZIP_DEFLATED) as z:
         z.write(out / "claude" / name / "SKILL.md", Path(name) / "SKILL.md")
+    if (worker_dir / "page.json").exists():
+        sys.path.insert(0, str(ROOT / "tools"))
+        import page
+        write(site / "index.html", page.render(json.loads((worker_dir / "page.json").read_text(encoding="utf-8")), name, industry))
     print(f"built {industry}/{slug}: claude, codex, chatgpt ({len(f['chatgpt'])} chars), grok, any-chat")
     return meta
 
