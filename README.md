@@ -7,7 +7,7 @@ Each one does one real job: you give it the messy work, it hands back a clean an
 
 <p align="center">
 <a href="https://gabrielteow-rumi.github.io/ai-workers/">Website (no code needed)</a> ·
-<a href="#the-workers">The workers</a> ·
+<a href="#find-your-industry">Find your industry</a> ·
 <a href="#how-to-use-one">How to use one</a> ·
 <a href="docs/autopilot.md">Run it on autopilot</a>
 </p>
@@ -25,26 +25,30 @@ Most "AI agent" repos teach you to build a system. These don't. Each worker here
 
 If one of these saves you an hour, a ⭐ helps other people find it.
 
-## The workers
+## Find your industry
 
-| Group | Worker | What it does | Status |
-|---|---|---|---|
-| Operations | [AI Accountant](workers/operations/accountant/) | Checks staff claims against receipts and policy. Catches duplicates, over-limit claims, missing receipts, wrong amounts and late claims before they're paid. | ✅ Ready |
-| Operations | Invoice Chaser | Finds overdue invoices and drafts polite reminders. | Coming soon |
-| Operations | Stock Checker | Spots low stock and drafts the reorder list. | Coming soon |
-| Sales | Lead Qualifier | Sorts new enquiries into hot, warm and cold, and says why. | Coming soon |
-| Sales | Follow-up Writer | Drafts the follow-up message for every lead that went quiet. | Coming soon |
-| Sales | Quotation Builder | Turns a customer's request into a clean quotation draft. | Coming soon |
-| Marketing | Content Planner | Turns one idea into a week of posts. | Coming soon |
-| Marketing | Comment Replier | Drafts on-brand replies to comments and DMs. | Coming soon |
-| Marketing | Review Responder | Drafts replies to Google reviews, good and bad. | Coming soon |
+Every industry has its own folder. Open yours, take the workers you need.
+
+<!-- catalog -->
+| Industry | Workers | Ready |
+|---|---|---|
+| **[Accounting firm](workers/accounting/)** | Staff claims check, Overdue invoice chaser, Bank reconciliation, Payroll check | 1 of 4 |
+| **[Marketing agency: AI video](workers/ai-video/)** | AI product ad (latest video model), AI presenter content, Cartoon series, Auto video editing, Ad creative rotation and regeneration | 0 of 5 |
+| **[Retail shop](workers/retail/)** | CCTV footfall and queue counter, Empty shelf spotter, After-hours alert, Till and cash check | 0 of 4 |
+| **[Factory & manufacturing](workers/manufacturing/)** | PPE and safety zone check, Defect detection on the line, Machine downtime log, Shift sheets to report, Supplier and PO chaser | 0 of 5 |
+| **[F&B](workers/fnb/)** | AI receptionist (bookings), Google review replies, Table wait-time CCTV, Menu and promo content | 0 of 4 |
+| **[Kindergarten & preschool](workers/kindergarten/)** | Daily parent updates, Enquiry to enrolment, Attendance and pickup alerts | 0 of 3 |
+| **[Property agency](workers/property/)** | Instant lead reply, Listing writer, Viewing scheduler, Rent collection | 0 of 4 |
+<!-- /catalog -->
+
+New workers are added every day. ⭐ Star the repo to see them first.
 
 ## How to use one
 
 Every worker folder has the same layout:
 
 ```
-workers/<group>/<worker>/
+workers/<industry>/<worker>/
   worker.md              the worker itself (one source file)
   formats/
     claude/<name>/SKILL.md   Claude: upload as a Skill, or drop into .claude/skills/

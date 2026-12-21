@@ -1,6 +1,6 @@
 """Build every worker into 5 ready-to-paste formats and refresh the landing page data.
 
-One source file per worker (workers/<group>/<role>/worker.md) becomes:
+One source file per worker (workers/<industry>/<job>/worker.md) becomes:
   formats/claude/<name>/SKILL.md   Claude (Claude.ai Skills, Claude Code)
   formats/codex/AGENTS.md          OpenAI Codex
   formats/chatgpt/instructions.md  ChatGPT custom GPT "Instructions" box
@@ -47,8 +47,8 @@ def build(worker_dir):
         raise SystemExit(f"{name}: ChatGPT instructions are {len(f['chatgpt'])} chars, limit {GPT_LIMIT}")
 
     # landing page data + downloads
-    slug = worker_dir.name
-    site = ROOT / "docs" / slug
+    industry, slug = worker_dir.parent.name, worker_dir.name
+    site = ROOT / "docs" / industry / slug
     site.mkdir(parents=True, exist_ok=True)
     write(site / "data.js", "window.WORKER = " + json.dumps({"meta": meta, "formats": f}, ensure_ascii=False, indent=1) + ";\n")
     with zipfile.ZipFile(site / f"{name}-sample-pack.zip", "w", zipfile.ZIP_DEFLATED) as z:
@@ -57,10 +57,40 @@ def build(worker_dir):
                 z.write(p, Path("sample-pack") / p.relative_to(worker_dir / "samples"))
     with zipfile.ZipFile(site / f"{name}-claude-skill.zip", "w", zipfile.ZIP_DEFLATED) as z:
         z.write(out / "claude" / name / "SKILL.md", Path(name) / "SKILL.md")
-    print(f"built {meta['group']}/{slug}: claude, codex, chatgpt ({len(f['chatgpt'])} chars), grok, any-chat")
+    print(f"built {industry}/{slug}: claude, codex, chatgpt ({len(f['chatgpt'])} chars), grok, any-chat")
     return meta
 
 
+SITE = "https://gabrielteow-rumi.github.io/ai-workers"
+
+
+def catalog():
+    """Industry folders, README table and website list, all from tools/catalog.json."""
+    cat = json.loads((ROOT / "tools" / "catalog.json").read_text(encoding="utf-8"))
+    for ind in cat:
+        for j in ind["jobs"]:
+            j["ready"] = (ROOT / "workers" / ind["slug"] / j["slug"] / "worker.md").exists()
+        lines = [f"# {ind['name']}\n", f"{ind['blurb']}\n", "| Worker | The problem it solves | Status |", "|---|---|---|"]
+        for j in ind["jobs"]:
+            link = f"[{j['title']}]({j['slug']}/)" if j["ready"] else j["title"]
+            status = f"✅ [Guide]({SITE}/{ind['slug']}/{j['slug']}/)" if j["ready"] else "Coming soon"
+            lines.append(f"| {link} | \"{j['hook']}\" | {status} |")
+        lines.append("\nEach worker folder has the worker, 5 ready-to-paste formats and practice files. [How to use one](../../README.md#how-to-use-one).")
+        write(ROOT / "workers" / ind["slug"] / "README.md", "\n".join(lines) + "\n")
+    rows = ["| Industry | Workers | Ready |", "|---|---|---|"]
+    for ind in cat:
+        ready = sum(j["ready"] for j in ind["jobs"])
+        names = ", ".join(j["title"] for j in ind["jobs"])
+        rows.append(f"| **[{ind['name']}](workers/{ind['slug']}/)** | {names} | {ready} of {len(ind['jobs'])} |")
+    readme = ROOT / "README.md"
+    text = readme.read_text(encoding="utf-8")
+    text = re.sub(r"<!-- catalog -->.*<!-- /catalog -->", "<!-- catalog -->\n" + "\n".join(rows) + "\n<!-- /catalog -->", text, flags=re.S)
+    write(readme, text)
+    write(ROOT / "docs" / "workers.js", "window.CATALOG = " + json.dumps(cat, ensure_ascii=False, indent=1) + ";\n")
+    print(f"catalog: {len(cat)} industries, {sum(len(i['jobs']) for i in cat)} workers, {sum(j['ready'] for i in cat for j in i['jobs'])} ready")
+
+
 if __name__ == "__main__":
-    workers = [build(p.parent) for p in sorted((ROOT / "workers").glob("*/*/worker.md"))]
-    write(ROOT / "docs" / "workers.js", "window.WORKERS = " + json.dumps(workers, ensure_ascii=False, indent=1) + ";\n")
+    for p in sorted((ROOT / "workers").glob("*/*/worker.md")):
+        build(p.parent)
+    catalog()

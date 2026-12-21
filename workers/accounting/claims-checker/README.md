@@ -17,7 +17,7 @@ Give it your staff claims, the receipts and your claim policy. It checks every c
 
 | Your AI | Do this |
 |---|---|
-| **Claude** | Download [the skill zip](https://gabrielteow-rumi.github.io/ai-workers/accountant/ai-accountant-claude-skill.zip), then in Claude go to Settings → Capabilities → Skills → Upload. In Claude Code, put the `ai-accountant` folder in `.claude/skills/`. |
+| **Claude** | Download [the skill zip](https://gabrielteow-rumi.github.io/ai-workers/accounting/claims-checker/ai-accountant-claude-skill.zip), then in Claude go to Settings → Capabilities → Skills → Upload. In Claude Code, put the `ai-accountant` folder in `.claude/skills/`. |
 | **ChatGPT** | Explore GPTs → Create → Configure. Paste [`formats/chatgpt/instructions.md`](formats/chatgpt/instructions.md) into Instructions. |
 | **Codex** | Put [`formats/codex/AGENTS.md`](formats/codex/AGENTS.md) in the folder with your claims files. |
 | **Grok** | Create a Project and paste [`formats/grok/instructions.md`](formats/grok/instructions.md) into its instructions. |
