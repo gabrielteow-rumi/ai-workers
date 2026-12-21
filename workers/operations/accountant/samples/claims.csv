@@ -1,0 +1,11 @@
+claim_id,staff,expense_date,submitted_on,category,description,amount_rm,receipt_file
+C001,Aina,2026-12-03,2026-12-18,Travel,Grab Office to KLCC,23.50,r01_grab.txt
+C002,Daniel,2026-12-04,2026-12-18,Fuel,Petronas fuel,120.00,r02_petronas.txt
+C003,Mei Ling,2026-12-08,2026-12-18,Meals,Client lunch,386.40,r03_client_lunch.txt
+C004,Aina,2026-12-12,2026-12-18,Travel,Ride Office to Client,46.00,r04_ride.txt
+C005,Aina,2026-12-12,2026-12-18,Travel,Ride to client meeting,46.00,r05_ride.txt
+C006,Raj,2026-12-10,2026-12-18,Accommodation,Hotel KL 1 night,248.00,
+C007,Daniel,2026-12-11,2026-12-18,Parking,Parking at client office,6.00,r07_parking.txt
+C008,Mei Ling,2026-12-16,2026-12-18,Meals,Team lunch,172.60,r08_team_lunch.txt
+C009,Raj,2026-10-28,2026-12-18,Travel,Toll to Seremban,18.40,r09_toll.txt
+C010,Siti,2026-12-17,2026-12-18,Office supplies,Printer paper and pens,89.90,r10_stationery.txt

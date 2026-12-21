@@ -1,0 +1,9 @@
+GRAB RECEIPT
+Booking ID: A-7F3K2Q
+Date: 03 Dec 2026  08:12
+From: Office, Jalan Ampang
+To: KLCC
+Fare: RM 21.50
+Platform fee: RM 2.00
+TOTAL PAID: RM 23.50
+Paid by: Visa ****

@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Workers: free AI workers for Claude, ChatGPT, Codex and Grok</title>
+<meta name="description" content="Free AI workers you can copy into Claude, ChatGPT, Codex or Grok in 2 minutes. Each one does one real job.">
+<link rel="icon" href="assets/rumi-mark.png"><link rel="stylesheet" href="assets/site.css"></head><body>
+<div class="wrap">
+<nav><a href="https://www.rumigroup.co"><img src="assets/rumi-logo.png" alt="RUMI"></a><span class="sp"></span><a class="gh" href="https://github.com/gabrielteow-rumi/ai-workers">★ Star on GitHub</a></nav>
+<header>
+ <span class="eyebrow">Free · no code · 2 minutes</span>
+ <h1>Hire an <span class="k">AI worker</span> for one job today.</h1>
+ <p class="lead">Each worker does one real job, like checking claims or chasing invoices. Copy it into the AI you already use. It does the work, you approve.</p>
+ <div class="row"><a class="btn" href="accountant/">Start with the AI Accountant →</a><a class="btn ghost" href="#workers">See all workers</a></div>
+ <div class="row" style="gap:8px"><span class="tag">Claude</span><span class="tag">ChatGPT</span><span class="tag">Codex</span><span class="tag">Grok</span><span class="tag">Any AI chat</span></div>
+</header>
+<section id="workers"><h2>The workers</h2><p class="lead" style="margin-bottom:24px">Grouped by the team they help. New ones are added regularly.</p><div id="list"></div></section>
+<section><h2>Want one to run by itself?</h2><p class="lead">Copying a worker into a chat means you still collect the files and press go. Making it run every day, with no one managing it, takes 11 more pieces.</p><div class="row"><a class="btn ghost" href="https://github.com/gabrielteow-rumi/ai-workers/blob/main/docs/autopilot.md">See the honest list →</a></div></section>
+<footer><img src="assets/rumi-mark.png" alt=""><span>Made by <a href="https://www.rumigroup.co">RUMI</a>. MIT licensed: use it, change it, share it.</span></footer>
+</div>
+<script src="workers.js"></script>
+<script>
+const SOON={Operations:[["Invoice Chaser","Finds overdue invoices and drafts polite reminders."],["Stock Checker","Spots low stock and drafts the reorder list."]],
+Sales:[["Lead Qualifier","Sorts new enquiries into hot, warm and cold, and says why."],["Follow-up Writer","Drafts the follow-up for every lead that went quiet."],["Quotation Builder","Turns a customer's request into a quotation draft."]],
+Marketing:[["Content Planner","Turns one idea into a week of posts."],["Comment Replier","Drafts on-brand replies to comments and DMs."],["Review Responder","Drafts replies to Google reviews, good and bad."]]};
+const live={}; (window.WORKERS||[]).forEach(w=>(live[w.group]=live[w.group]||[]).push(w));
+const SLUG={"ai-accountant":"accountant"};
+let h=""; for(const g of ["Operations","Sales","Marketing"]){
+ h+=`<h3 style="margin:26px 0 12px">${g}</h3><div class="grid">`;
+ (live[g]||[]).forEach(w=>h+=`<a class="card" style="text-decoration:none;color:inherit" href="${SLUG[w.name]}/"><span class="tag g">Ready</span><h3 style="margin-top:10px">${w.title}</h3><p class="note" style="margin:0">${w.description.split(". ")[0]}.</p></a>`);
+ SOON[g].forEach(([t,d])=>h+=`<div class="card soon"><span class="tag">Coming soon</span><h3 style="margin-top:10px">${t}</h3><p class="note" style="margin:0">${d}</p></div>`);
+ h+="</div>";}
+document.getElementById("list").innerHTML=h;
+</script></body></html>
