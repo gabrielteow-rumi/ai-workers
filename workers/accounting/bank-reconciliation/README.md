@@ -2,7 +2,7 @@
 
 **Shows you only the lines that don't match, so the bank agrees with the books.**
 
-Give it your bank statement, your cash book and the opening and closing balances. It matches every line, then hands back **only the exceptions**, with the reason, a suggested journal entry and a reconciliation statement that ends at RM 0.00. You post the journals.
+Give it your bank statement, your cash book and the opening and closing balances. It matches every line, then hands back **only the exceptions**, with the reason, a suggested journal entry and a reconciliation statement that ends at $0.00. You post the journals.
 
 | It catches | Example |
 |---|---|
@@ -10,7 +10,7 @@ Give it your bank statement, your cash book and the opening and closing balances
 | Interest not in the books | A small interest credit nobody recorded |
 | Unpresented cheques | A cheque written in November that the bank hasn't cleared yet |
 | Deposits in transit | A night deposit the bank credits next month |
-| Amount differences | Two digits swapped: RM 2,430.00 in the books, RM 2,340.00 at the bank |
+| Amount differences | Two digits swapped: $2,430.00 in the books, $2,340.00 at the bank |
 | Duplicates in the books | The same bill entered twice |
 
 It also handles one bank deposit that pays two or more invoices.
@@ -27,9 +27,9 @@ It also handles one bank deposit that pays two or more invoices.
 
 ## Test it on the sample pack
 
-[`samples/`](samples/) has a made-up bank statement (20 lines), a cash book (21 lines) and the balances for November 2026. The bank and the books are RM 312.00 apart. Run the worker on them and compare with [`answer_key.md`](samples/answer_key.md).
+[`samples/`](samples/) has a made-up bank statement (20 lines), a cash book (21 lines) and the balances for November 2026. The bank and the books are $312.00 apart. Run the worker on them and compare with [`answer_key.md`](samples/answer_key.md).
 
-Expected: **16 bank lines matched, 7 exceptions, and the RM 312.00 difference explained down to RM 0.00.** Both adjusted balances come to RM 51,026.30.
+Expected: **16 bank lines matched, 7 exceptions, and the $312.00 difference explained down to $0.00.** Both adjusted balances come to $51,026.30.
 
 ## Safety
 

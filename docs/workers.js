@@ -14,14 +14,14 @@ window.CATALOG = [
    {
     "slug": "invoice-chaser",
     "title": "Overdue invoice chaser",
-    "hook": "RM 48,000 is sitting in your clients' pockets, not yours.",
+    "hook": "$48,000 is sitting in your clients' pockets, not yours.",
     "keyword": "INVOICE",
     "ready": true
    },
    {
     "slug": "bank-reconciliation",
     "title": "Bank reconciliation",
-    "hook": "It's 11 pm and the bank still doesn't match the books by RM 312.",
+    "hook": "It's 11 pm and the bank still doesn't match the books by $312.",
     "keyword": "RECON",
     "ready": true
    },
@@ -105,7 +105,7 @@ window.CATALOG = [
    {
     "slug": "till-check",
     "title": "Till and cash check",
-    "hook": "The till is RM 85 short. Again.",
+    "hook": "The till is $85 short. Again.",
     "keyword": "TILL",
     "ready": false
    }

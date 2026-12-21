@@ -1,7 +1,7 @@
 # Sample Sdn Bhd: pay rules, December 2026 (sample)
 
 ## Staff
-| Employee | Monthly basic (RM) | Type |
+| Employee | Monthly basic ($) | Type |
 |---|---|---|
 | Aisha | 3,900.00 | Office |
 | Bala | 3,380.00 | Field |
@@ -16,7 +16,7 @@
 
 ## Rules
 - **Overtime (OT):** OT pay = OT hours x (basic / 26 / 8 x 1.5). Normal working days only. OT hours must match the timesheet.
-- **Transport allowance:** RM 150.00 a month, for **Field** staff only. Office staff get none.
+- **Transport allowance:** $150.00 a month, for **Field** staff only. Office staff get none.
 - **Unpaid leave:** deduct basic / 26 for each unpaid leave day.
 - **New joiners and leavers:** pay basic x calendar days employed in the month / calendar days in the month (December has 31).
 - **Gross** = basic paid + OT pay + allowances - unpaid leave deduction.

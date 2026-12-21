@@ -1,4 +1,4 @@
-payment_date,payer,reference,amount_rm
+payment_date,payer,reference,amount
 2026-12-02,Intan Studio,INV-1050,3200.00
 2026-12-12,Cahaya Printing,INV-1046,3000.00
 2026-12-15,Evergreen Logistics,INV-1049,2000.00

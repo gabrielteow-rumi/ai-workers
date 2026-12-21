@@ -29,7 +29,7 @@ Give it your draft payroll, the timesheets and your pay rules. It recomputes eve
 
 [`samples/`](samples/) has a made-up December 2026 payroll for 10 employees, the timesheets and the pay rules. 6 employees are correct; 4 have a problem. Run the worker on them and compare with [`answer_key.md`](samples/answer_key.md).
 
-Expected: **6 OK, 4 flagged** (Dewi's OT paid at the wrong rate, Emir's OT hours don't match the timesheet, Farah's allowance isn't allowed, Gopal's unpaid leave wasn't deducted). The draft net payroll is **RM 370.13 too high**.
+Expected: **6 OK, 4 flagged** (Dewi's OT paid at the wrong rate, Emir's OT hours don't match the timesheet, Farah's allowance isn't allowed, Gopal's unpaid leave wasn't deducted). The draft net payroll is **$370.13 too high**.
 
 The contribution rate in the sample is a simplified practice rate, not an official one.
 

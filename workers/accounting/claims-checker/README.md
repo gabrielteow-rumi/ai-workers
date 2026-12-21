@@ -27,7 +27,7 @@ Give it your staff claims, the receipts and your claim policy. It checks every c
 
 [`samples/`](samples/) has 10 made-up claims, 9 receipts and a policy. 5 claims are clean; 5 have a problem. Run the worker on them and compare with [`answer_key.md`](samples/answer_key.md).
 
-Expected: **5 ready (RM 285.40), 5 flagged (RM 871.40 held back)**, including the duplicate ride (trip #48213, claimed twice).
+Expected: **5 ready ($285.40), 5 flagged ($871.40 held back)**, including the duplicate ride (trip #48213, claimed twice).
 
 ## Safety
 

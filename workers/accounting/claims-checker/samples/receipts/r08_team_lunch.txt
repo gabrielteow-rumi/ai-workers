@@ -1,9 +1,9 @@
 KEDAI KOPI HOCK SENG
 16/12/2026  12:48   Bill 3310
-Chicken Rice x6      RM 72.00
-Iced Lemon Tea x6    RM 30.00
-Extra egg x4         RM  8.00
-Subtotal             RM 110.00
-SST 6%               RM   6.60
-Service 10%          RM  11.00
-TOTAL                RM 127.60
+Chicken Rice x6      $72.00
+Iced Lemon Tea x6    $30.00
+Extra egg x4         $  8.00
+Subtotal             $110.00
+SST 6%               $   6.60
+Service 10%          $  11.00
+TOTAL                $127.60

@@ -3,4 +3,4 @@ Trip #48213   Staff claim
 Date: 12 Dec 2026   Time: 8:42 AM
 Trip: Office -> Client
 Distance: 14.2 km
-Total: RM 46.00
+Total: $46.00
