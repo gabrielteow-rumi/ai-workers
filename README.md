@@ -33,7 +33,7 @@ Every industry has its own folder. Open yours, take the workers you need.
 | Industry | Workers | Ready |
 |---|---|---|
 | **[Accounting firm](workers/accounting/)** | Staff claims check, Overdue invoice chaser, Bank reconciliation, Payroll check | 4 of 4 |
-| **[Marketing agency: AI video](workers/ai-video/)** | AI product ad (latest video model), AI presenter content, Cartoon series, Auto video editing, Ad creative rotation and regeneration | 0 of 5 |
+| **[Marketing agency: AI video](workers/ai-video/)** | AI product ad (latest video model), AI presenter content, Cartoon series, Auto video editing, Ad creative rotation and regeneration | 5 of 5 |
 | **[Retail shop](workers/retail/)** | CCTV footfall and queue counter, Empty shelf spotter, After-hours alert, Till and cash check | 0 of 4 |
 | **[Factory & manufacturing](workers/manufacturing/)** | PPE and safety zone check, Defect detection on the line, Machine downtime log, Shift sheets to report, Supplier and PO chaser | 0 of 5 |
 | **[F&B](workers/fnb/)** | AI receptionist (bookings), Google review replies, Table wait-time CCTV, Menu and promo content | 0 of 4 |

@@ -1,0 +1,85 @@
+date,ad_id,ad_name,impressions,reach,frequency,clicks,spend,results
+2026-12-01,A101,Glow Serum - Hook 7 Hari,4200,2625,1.60,101,46.20,5
+2026-12-02,A101,Glow Serum - Hook 7 Hari,4300,2389,1.80,108,47.30,5
+2026-12-03,A101,Glow Serum - Hook 7 Hari,4250,2125,2.00,104,46.75,5
+2026-12-04,A101,Glow Serum - Hook 7 Hari,4300,1955,2.20,104,47.30,5
+2026-12-05,A101,Glow Serum - Hook 7 Hari,4250,1771,2.40,101,46.75,5
+2026-12-06,A101,Glow Serum - Hook 7 Hari,4200,1615,2.60,97,46.20,5
+2026-12-07,A101,Glow Serum - Hook 7 Hari,4300,1536,2.80,95,47.30,4
+2026-12-08,A101,Glow Serum - Hook 7 Hari,4250,1466,2.90,87,46.75,4
+2026-12-09,A101,Glow Serum - Hook 7 Hari,4300,1303,3.30,67,47.30,3
+2026-12-10,A101,Glow Serum - Hook 7 Hari,4200,1200,3.50,61,46.20,3
+2026-12-11,A101,Glow Serum - Hook 7 Hari,4250,1149,3.70,60,46.75,2
+2026-12-12,A101,Glow Serum - Hook 7 Hari,4300,1103,3.90,58,47.30,2
+2026-12-13,A101,Glow Serum - Hook 7 Hari,4200,1024,4.10,55,46.20,2
+2026-12-14,A101,Glow Serum - Hook 7 Hari,4250,988,4.30,54,46.75,2
+2026-12-01,A102,Sunscreen - Pantai Test,3800,2533,1.50,80,38.00,6
+2026-12-02,A102,Sunscreen - Pantai Test,3850,2406,1.60,83,38.50,6
+2026-12-03,A102,Sunscreen - Pantai Test,3800,2235,1.70,81,38.00,6
+2026-12-04,A102,Sunscreen - Pantai Test,3850,2139,1.80,81,38.50,6
+2026-12-05,A102,Sunscreen - Pantai Test,3800,2000,1.90,79,38.00,6
+2026-12-06,A102,Sunscreen - Pantai Test,3850,1925,2.00,79,38.50,5
+2026-12-07,A102,Sunscreen - Pantai Test,3800,1810,2.10,78,38.00,6
+2026-12-08,A102,Sunscreen - Pantai Test,3850,1750,2.20,78,38.50,6
+2026-12-09,A102,Sunscreen - Pantai Test,3800,1652,2.30,76,38.00,6
+2026-12-10,A102,Sunscreen - Pantai Test,3850,1604,2.40,76,38.50,5
+2026-12-11,A102,Sunscreen - Pantai Test,3800,1520,2.50,74,38.00,3
+2026-12-12,A102,Sunscreen - Pantai Test,3850,1481,2.60,74,38.50,3
+2026-12-13,A102,Sunscreen - Pantai Test,3800,1407,2.70,72,38.00,3
+2026-12-14,A102,Sunscreen - Pantai Test,3850,1375,2.80,72,38.50,2
+2026-12-01,A103,Cleanser - Pagi Segar,3500,2333,1.50,77,33.25,5
+2026-12-02,A103,Cleanser - Pagi Segar,3550,2219,1.60,80,33.73,5
+2026-12-03,A103,Cleanser - Pagi Segar,3500,2059,1.70,78,33.25,5
+2026-12-04,A103,Cleanser - Pagi Segar,3550,2088,1.70,78,33.73,5
+2026-12-05,A103,Cleanser - Pagi Segar,3500,1944,1.80,76,33.25,5
+2026-12-06,A103,Cleanser - Pagi Segar,3550,1868,1.90,78,33.73,5
+2026-12-07,A103,Cleanser - Pagi Segar,3500,1842,1.90,75,33.25,5
+2026-12-08,A103,Cleanser - Pagi Segar,3550,1775,2.00,77,33.73,5
+2026-12-09,A103,Cleanser - Pagi Segar,3500,1667,2.10,74,33.25,4
+2026-12-10,A103,Cleanser - Pagi Segar,3550,1690,2.10,76,33.73,5
+2026-12-11,A103,Cleanser - Pagi Segar,3500,1591,2.20,74,33.25,5
+2026-12-12,A103,Cleanser - Pagi Segar,3550,1543,2.30,75,33.73,5
+2026-12-13,A103,Cleanser - Pagi Segar,3500,1522,2.30,73,33.25,4
+2026-12-14,A103,Cleanser - Pagi Segar,3550,1479,2.40,75,33.73,5
+2026-12-01,A104,Sheet Mask - 3 Minit,3000,1765,1.70,54,25.50,4
+2026-12-02,A104,Sheet Mask - 3 Minit,3050,1605,1.90,56,25.93,4
+2026-12-03,A104,Sheet Mask - 3 Minit,3000,1429,2.10,55,25.50,4
+2026-12-04,A104,Sheet Mask - 3 Minit,3050,1326,2.30,55,25.93,4
+2026-12-05,A104,Sheet Mask - 3 Minit,3000,1200,2.50,53,25.50,4
+2026-12-06,A104,Sheet Mask - 3 Minit,3050,984,3.10,37,25.93,3
+2026-12-07,A104,Sheet Mask - 3 Minit,3000,1250,2.40,54,25.50,4
+2026-12-08,A104,Sheet Mask - 3 Minit,3050,1220,2.50,54,25.93,4
+2026-12-09,A104,Sheet Mask - 3 Minit,3000,1154,2.60,53,25.50,4
+2026-12-10,A104,Sheet Mask - 3 Minit,3050,1173,2.60,55,25.93,4
+2026-12-11,A104,Sheet Mask - 3 Minit,3000,1111,2.70,52,25.50,4
+2026-12-12,A104,Sheet Mask - 3 Minit,3050,1130,2.70,54,25.93,4
+2026-12-13,A104,Sheet Mask - 3 Minit,3000,1071,2.80,52,25.50,4
+2026-12-14,A104,Sheet Mask - 3 Minit,3050,1089,2.80,54,25.93,4
+2026-12-01,A105,Bundle Raya - Hadiah Kulit,2600,1857,1.40,68,31.20,5
+2026-12-02,A105,Bundle Raya - Hadiah Kulit,2650,1767,1.50,70,31.80,5
+2026-12-03,A105,Bundle Raya - Hadiah Kulit,2600,1733,1.50,68,31.20,5
+2026-12-04,A105,Bundle Raya - Hadiah Kulit,2650,1656,1.60,69,31.80,5
+2026-12-05,A105,Bundle Raya - Hadiah Kulit,2600,1529,1.70,69,31.20,5
+2026-12-06,A105,Bundle Raya - Hadiah Kulit,2650,1559,1.70,68,31.80,5
+2026-12-07,A105,Bundle Raya - Hadiah Kulit,2600,1444,1.80,68,31.20,5
+2026-12-08,A105,Bundle Raya - Hadiah Kulit,2650,1395,1.90,69,31.80,5
+2026-12-09,A105,Bundle Raya - Hadiah Kulit,2600,1368,1.90,67,31.20,5
+2026-12-10,A105,Bundle Raya - Hadiah Kulit,2650,1325,2.00,69,31.80,5
+2026-12-11,A105,Bundle Raya - Hadiah Kulit,2600,1300,2.00,68,31.20,5
+2026-12-12,A105,Bundle Raya - Hadiah Kulit,2650,1262,2.10,68,31.80,5
+2026-12-13,A105,Bundle Raya - Hadiah Kulit,2600,1238,2.10,67,31.20,5
+2026-12-14,A105,Bundle Raya - Hadiah Kulit,2650,1205,2.20,69,31.80,5
+2026-12-01,A106,Travel Set - Test Baru,220,200,1.10,5,2.31,0
+2026-12-02,A106,Travel Set - Test Baru,240,218,1.10,6,2.52,0
+2026-12-03,A106,Travel Set - Test Baru,230,209,1.10,5,2.42,0
+2026-12-04,A106,Travel Set - Test Baru,250,227,1.10,6,2.62,0
+2026-12-05,A106,Travel Set - Test Baru,210,191,1.10,5,2.21,0
+2026-12-06,A106,Travel Set - Test Baru,240,218,1.10,5,2.52,0
+2026-12-07,A106,Travel Set - Test Baru,230,209,1.10,6,2.42,0
+2026-12-08,A106,Travel Set - Test Baru,220,200,1.10,5,2.31,0
+2026-12-09,A106,Travel Set - Test Baru,250,227,1.10,6,2.62,0
+2026-12-10,A106,Travel Set - Test Baru,240,218,1.10,5,2.52,0
+2026-12-11,A106,Travel Set - Test Baru,230,209,1.10,6,2.42,0
+2026-12-12,A106,Travel Set - Test Baru,220,200,1.10,5,2.31,0
+2026-12-13,A106,Travel Set - Test Baru,240,218,1.10,5,2.52,0
+2026-12-14,A106,Travel Set - Test Baru,230,209,1.10,5,2.42,0

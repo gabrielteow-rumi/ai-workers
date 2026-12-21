@@ -44,35 +44,35 @@ window.CATALOG = [
     "title": "AI product ad (latest video model)",
     "hook": "This ad was never filmed.",
     "keyword": "VIDEO",
-    "ready": false
+    "ready": true
    },
    {
     "slug": "ai-presenter",
     "title": "AI presenter content",
     "hook": "She posts 3 videos a day. She was never filmed.",
     "keyword": "AVATAR",
-    "ready": false
+    "ready": true
    },
    {
     "slug": "cartoon-series",
     "title": "Cartoon series",
     "hook": "Brands with a mascot get remembered. Drawing one every week costs a fortune.",
     "keyword": "CARTOON",
-    "ready": false
+    "ready": true
    },
    {
     "slug": "auto-video-editing",
     "title": "Auto video editing",
     "hook": "Your editor spends 6 hours cutting one 30-second reel.",
     "keyword": "EDIT",
-    "ready": false
+    "ready": true
    },
    {
     "slug": "ad-creative-rotation",
     "title": "Ad creative rotation and regeneration",
     "hook": "Your ad stopped working on day 9. Nobody noticed until day 30.",
     "keyword": "ADS",
-    "ready": false
+    "ready": true
    }
   ]
  },

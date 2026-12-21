@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free AI Video Editor: Your editor spends 6 hours cutting one 30-second reel.</title>
+<meta name="description" content="Your AI Video Editor reads the raw-footage transcript, picks the best takes, and hands back the cut list, captions and 3 versions. You review the plan and apply it in your editing app.">
+<meta property="og:title" content="Free AI Video Editor"><meta property="og:image" content="../../assets/rumi-logo.png">
+<link rel="icon" href="../../assets/rumi-mark.png"><link rel="stylesheet" href="../../assets/site.css"></head><body>
+<div class="wrap">
+<nav><a href="../../"><img src="../../assets/rumi-logo.png" alt="RUMI"></a><span class="sp"></span><a class="gh" href="https://github.com/gabrielteow-rumi/ai-workers">★ Star on GitHub</a></nav>
+<header>
+ <span class="eyebrow">Free AI worker · <a href="../../#ai-video" style="color:inherit">Marketing agency</a></span>
+ <h1>Your editor spends 6 hours cutting one 30-second <span class="k">reel</span>.</h1>
+ <p class="lead">Your AI Video Editor reads the raw-footage transcript, picks the best takes, and hands back the cut list, captions and 3 versions. You review the plan and apply it in your editing app.</p>
+ <div class="row"><a class="btn" href="#get">Get the worker →</a><a class="btn ghost" href="#test">Try it on the sample pack</a></div>
+</header>
+<section><h2>Here's how it works</h2><div class="steps" style="margin-top:22px"><div class="card"><h3>Reads the transcript</h3><p class="note" style="margin:0">It takes your raw footage as text with timestamps, plus a short brief.</p></div><div class="card"><h3>Picks the best takes</h3><p class="note" style="margin:0">It drops false starts, retakes, filler, long pauses and off-topic lines.</p></div><div class="card"><h3>Builds the cut</h3><p class="note" style="margin:0">You get an edit list, captions re-timed to the new cut and b-roll ideas.</p></div></div></section>
+<section><h2>What it does</h2><div class="grid" style="margin-top:18px"><div class="card"><span class="tag r">False starts</span><p style="margin:10px 0 0">Abandoned takes and lines that trail off are dropped.</p></div><div class="card"><span class="tag r">Redo cues</span><p style="margin:10px 0 0">&quot;Let me redo that&quot; and other crew talk never reach the cut.</p></div><div class="card"><span class="tag y">Mistakes</span><p style="margin:10px 0 0">When the speaker corrects a fact, only the corrected take stays.</p></div><div class="card"><span class="tag y">Filler and pauses</span><p style="margin:10px 0 0">Filler-heavy lines, long pauses and off-topic chatter are cut.</p></div><div class="card"><span class="tag g">3 versions</span><p style="margin:10px 0 0">A 30 s reel, a 15 s cutdown and a 1:1 note, with captions re-timed.</p></div><div class="card"><span class="tag g">No invented lines</span><p style="margin:10px 0 0">Every caption is something the speaker really said.</p></div></div></section>
+<section id="get"><h2>Get the worker</h2><p class="lead">Pick the AI you already use.</p>
+ <div class="tabs" role="tablist"><button role="tab" data-t="claude" aria-selected="true">Claude</button><button role="tab" data-t="chatgpt" aria-selected="false">ChatGPT</button><button role="tab" data-t="codex" aria-selected="false">Codex</button><button role="tab" data-t="grok" aria-selected="false">Grok</button><button role="tab" data-t="prompt" aria-selected="false">Any AI chat</button></div>
+ <div class="card"><div class="pane on" data-p="claude"><h3>Claude</h3><ol><li><b>Easiest:</b> in claude.ai, create a <b>Project</b> called "AI Video Editor". Copy the text below and paste it into the Project's instructions.</li>
+   <li><b>Or as a Skill:</b> <a href="ai-video-editor-claude-skill.zip">download the skill zip</a>, then upload it in Claude's settings under Skills. In Claude Code, unzip it into <code>.claude/skills/</code>.</li>
+   <li>Start a chat in the Project, attach your raw footage transcript with timestamps and a short brief, and say "plan the cut for this footage".</li></ol></div><div class="pane" data-p="chatgpt"><h3>ChatGPT</h3><ol><li>Go to <b>GPTs → Create → Configure</b>. Name it "AI Video Editor".</li>
+   <li>Copy the text below and paste it into <b>Instructions</b>. Save.</li>
+   <li>Open your new GPT, attach your raw footage transcript with timestamps and a short brief, and say "plan the cut for this footage".</li></ol>
+   <p class="note">Making a custom GPT needs a paid ChatGPT plan. On the free plan, use the "Any AI chat" tab instead.</p><ol style="display:none"></ol></div><div class="pane" data-p="codex"><h3>Codex</h3><ol><li>Put your raw footage transcript with timestamps and a short brief in one folder.</li>
+   <li>Copy the text below into a file called <code>AGENTS.md</code> in that folder.</li>
+   <li>Open Codex in the folder and say "plan the cut for this footage".</li></ol></div><div class="pane" data-p="grok"><h3>Grok</h3><ol><li>In Grok, create a new <b>Project</b> called "AI Video Editor".</li>
+   <li>Copy the text below and paste it into the Project's instructions.</li>
+   <li>Upload your raw footage transcript with timestamps and a short brief, and say "plan the cut for this footage".</li></ol></div><div class="pane" data-p="prompt"><h3>Any AI chat</h3><ol><li>Open a new chat in any AI tool.</li>
+   <li>Copy the text below and send it as your first message.</li>
+   <li>When it replies "Ready", send your raw footage transcript with timestamps and a short brief.</li></ol></div><div class="copy"><pre id="code">Loading…</pre><button class="btn" id="copybtn">Copy</button></div></div>
+</section>
+<section id="test"><h2>Test it before you trust it</h2><p class="lead">A made-up raw transcript for a small cafe brand: 27 segments across 4 clip files, with an edit brief and an answer key. Nothing in it is a real person or brand.</p>
+ <div class="row"><a class="btn" href="ai-video-editor-sample-pack.zip">Download the sample pack</a></div>
+ <div class="card"><p class="eyebrow" style="margin:0 0 12px">What your AI should hand back</p>
+  <div class="grid" style="grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px"><div><div class="money" style="color:var(--ink)">27</div><span class="note">segments in</span></div><div><div class="money" style="color:var(--green)">7</div><span class="note">kept for the reel</span></div><div><div class="money" style="color:var(--red)">20</div><span class="note">dropped</span></div></div>
+  <table><thead><tr><th>Clip</th><th>In</th><th>Out</th><th>Duration</th></tr></thead><tbody><tr><td>cafe_A.mp4</td><td>9.0 s</td><td>13.2 s</td><td>4.2 s</td></tr><tr><td>cafe_A.mp4</td><td>19.8 s</td><td>23.4 s</td><td>3.6 s</td></tr><tr><td>cafe_B.mp4</td><td>8.0 s</td><td>12.5 s</td><td>4.5 s</td></tr><tr><td>cafe_B.mp4</td><td>17.0 s</td><td>21.0 s</td><td>4.0 s</td></tr><tr><td>cafe_C.mp4</td><td>5.0 s</td><td>10.4 s</td><td>5.4 s</td></tr><tr><td>cafe_C.mp4</td><td>12.0 s</td><td>15.6 s</td><td>3.6 s</td></tr><tr><td>cafe_D.mp4</td><td>6.0 s</td><td>10.7 s</td><td>4.7 s</td></tr><tr><td>Reel total</td><td></td><td></td><td>30.0 s</td></tr></tbody></table>
+  <p class="note" style="margin:14px 0 0">Sample data only, made up for practice. Before you upload real company data to any AI tool, check your company's data rules.</p></div>
+</section>
+<section><h2>Want it to run by itself?</h2><p class="lead">With this guide, <b>you</b> still collect the files and press go every time. A worker that runs every day with no one managing it also needs:</p>
+ <div class="grid" style="margin:18px 0"><div class="card"><h3>Reads your footage itself</h3><p class="note" style="margin:0">It picks up new clips from a shared folder and transcribes them.</p></div><div class="card"><h3>Cuts the video</h3><p class="note" style="margin:0">It applies the edit list and exports the reel, so no one opens a timeline.</p></div><div class="card"><h3>Burns in the captions</h3><p class="note" style="margin:0">Captions are timed and added for you.</p></div><div class="card"><h3>Makes all 3 sizes</h3><p class="note" style="margin:0">9:16 reel, 15 s cutdown and 1:1 come out together.</p></div><div class="card"><h3>Waits for EXPORT</h3><p class="note" style="margin:0">Nothing goes out until you reply EXPORT.</p></div><div class="card"><h3>Keeps your brand rules</h3><p class="note" style="margin:0">Name spelling and words to avoid are checked on every cut.</p></div></div>
+ <div class="row"><a class="btn" href="https://www.rumigroup.co">Let RUMI run it for you →</a><a class="btn ghost" href="https://github.com/gabrielteow-rumi/ai-workers/blob/main/docs/autopilot.md">The full list</a></div>
+</section>
+<footer><img src="../../assets/rumi-mark.png" alt=""><span>Made by <a href="https://www.rumigroup.co">RUMI</a>. Free and MIT licensed. <a href="https://github.com/gabrielteow-rumi/ai-workers">If it helped, a ⭐ on GitHub helps others find it.</a></span></footer>
+</div>
+<script src="data.js"></script>
+<script>
+const F=window.WORKER.formats; const code=document.getElementById("code"), btn=document.getElementById("copybtn");
+function show(t){document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));document.querySelectorAll(".pane").forEach(p=>p.classList.toggle("on",p.dataset.p===t));code.textContent=F[t==="claude"?"chatgpt":t];btn.textContent="Copy";}
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>show(b.dataset.t));
+btn.onclick=async()=>{try{await navigator.clipboard.writeText(code.textContent)}catch(e){const r=document.createRange();r.selectNodeContents(code);getSelection().removeAllRanges();getSelection().addRange(r);document.execCommand("copy")}btn.textContent="Copied ✓";};
+show("claude");
+</script></body></html>
