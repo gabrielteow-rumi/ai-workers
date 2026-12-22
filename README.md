@@ -43,6 +43,12 @@ Every industry has its own folder. Open yours, take the workers you need.
 
 New workers are added every day. ⭐ Star the repo to see them first.
 
+## AI updates
+
+What just launched, shown on one real job.
+
+- [Claude Quick Write](https://gabrielteow-rumi.github.io/ai-workers/ai-updates/quick-write/): answer customers by talking instead of typing.
+
 ## How to use one
 
 Every worker folder has the same layout:
