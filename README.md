@@ -47,6 +47,7 @@ New workers are added every day. ⭐ Star the repo to see them first.
 
 What just launched, shown on one real job.
 
+- [OpenAI Skydive](https://gabrielteow-rumi.github.io/ai-workers/ai-updates/skydive/): say the job, and ChatGPT uses your mouse to do it.
 - [Claude Quick Write](https://gabrielteow-rumi.github.io/ai-workers/ai-updates/quick-write/): answer customers by talking instead of typing.
 
 ## How to use one
