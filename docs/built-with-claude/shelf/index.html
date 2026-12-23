@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free guide: turn your online shop into a real shelf with Claude</title>
+<meta name="description" content="Try the demo shop, copy the prompt, and make a shop page that feels like a real shelf.">
+<meta property="og:title" content="Turn your online shop into a real shelf"><meta property="og:image" content="https://gabrielteow-rumi.github.io/ai-workers/assets/rumi-logo.png">
+<link rel="icon" href="../../assets/rumi-mark.png"><link rel="stylesheet" href="../../assets/site.css">
+<style>ul{padding-left:22px}li{margin:6px 0}.demo{display:block;width:100%;height:720px;border:0}.frame{padding:0;overflow:hidden;margin-top:18px}pre{max-height:460px;padding-top:62px}</style></head><body>
+<div class="wrap">
+<nav><a href="../../"><img src="../../assets/rumi-logo.png" alt="RUMI"></a><span class="sp"></span><a class="gh" href="https://github.com/gabrielteow-rumi/ai-workers">★ Star on GitHub</a></nav>
+<header>
+ <span class="eyebrow">Free guide · Built with Claude</span>
+ <h1>Turn your online shop into <span class="k">a real shelf.</span></h1>
+ <p class="lead">Try the shop from the video. Then copy the prompt, add your own products, and let Claude build yours.</p>
+ <div class="row"><a class="btn" href="#prompt">Get the prompt →</a><a class="btn ghost" href="demo/">Open the demo shop</a></div>
+</header>
+<section><h2>Try it: tap a product</h2><p class="note">Made-up brands. Nothing is sold here.</p><div class="card frame"><iframe class="demo" src="demo/" title="The Corner Shelf demo shop"></iframe></div></section>
+<section id="prompt"><h2>Copy the prompt</h2><p class="lead" style="margin-bottom:18px">Change the parts in [brackets], then paste it into a new Claude chat.</p>
+<div class="copy"><button class="btn" id="c">Copy</button><pre id="p" tabindex="0">Make my shop feel like a real shop shelf.
+
+Build it as one web page that works on phones first.
+
+My shop: [shop name]
+My products (name, price):
+- [Product 1], [price]
+- [Product 2], [price]
+- [Product 3], [price]
+
+How it should look:
+- A striped shop awning at the top, with a hanging sign showing my shop name.
+- Wooden shelves with 4 products on each. Each product stands on the shelf with a small price tag under it.
+- Draw simple packaging for each product. If I upload photos, use my photos instead.
+
+How it should work:
+- When I tap a product, it flies into a basket at the bottom of the screen.
+- The basket shows the number of items and the total.
+- Show a list of what is in the basket, with + and - buttons.
+- It must also work with a keyboard and a screen reader.
+
+Rules:
+- Use only my product names and prices. Do not invent offers, reviews or stock levels.
+- The Checkout button must not take money. Make it say &quot;Demo only&quot;.
+- When you finish, check every price and total against my list and tell me what you checked.</pre></div>
+<p class="note">Your shop will not look exactly like ours. Claude draws it fresh each time, so ask for changes until you like it.</p></section>
+<section><h2>Make it yours</h2><div class="steps" style="margin-top:22px">
+ <div class="card"><h3>Start with 4 to 12 products</h3><p class="note" style="margin:0">Paste names and prices from your price list.</p></div>
+ <div class="card"><h3>Upload your product photos</h3><p class="note" style="margin:0">Say "use my photos instead of the drawings". Photos with a plain background work best.</p></div>
+ <div class="card"><h3>Ask for one small thing at a time</h3><p class="note" style="margin:0">Try: "make the products wobble when I tap", "add a shelf for bestsellers", or "use my brand colours".</p></div></div></section>
+<section><h2>Before you take real orders</h2><ul>
+ <li><b>Connect a real checkout.</b> This page only adds up the basket. It cannot take money, save orders or track stock.</li>
+ <li><b>Never collect card numbers on a page like this.</b> Use your shop platform or payment provider's own checkout.</li>
+ <li><b>Check every price yourself</b> before you share the page.</li>
+ <li><b>Test it on your own phone,</b> not just your computer.</li></ul>
+ <p class="note">RUMI is not affiliated with Anthropic, the maker of Claude.</p></section>
+<section><h2>Want the shop to run by itself?</h2><p class="lead">This page shows the products. RUMI builds AI workers that handle the work behind it every day, and ask you only when it matters.</p><div class="row"><a class="btn" href="https://www.rumigroup.co">See RUMI →</a><a class="btn ghost" href="../../">More free guides</a></div></section>
+<footer><img src="../../assets/rumi-mark.png" alt=""><span>RUMI · free AI guides</span></footer></div>
+<script>document.getElementById("c").onclick=async e=>{const t=document.getElementById("p").textContent;try{await navigator.clipboard.writeText(t);e.target.textContent="Copied"}catch{getSelection().selectAllChildren(document.getElementById("p"));e.target.textContent="Press Ctrl+C"}setTimeout(()=>e.target.textContent="Copy",1800)}</script></body></html>

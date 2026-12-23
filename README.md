@@ -43,6 +43,10 @@ Every industry has its own folder. Open yours, take the workers you need.
 
 New workers are added every day. ⭐ Star the repo to see them first.
 
+## Built with Claude
+
+- [A shop that feels like a real shelf](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/shelf/): try the demo shop, then copy the prompt.
+
 ## AI updates
 
 What just launched, shown on one real job.
