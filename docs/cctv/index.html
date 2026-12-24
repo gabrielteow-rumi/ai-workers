@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Six jobs for the CCTV you already own · free guide</title><meta name="description" content="Copy a prompt, add a snapshot. Count the queue, spot empty shelves, sort night alerts, find missing cash, check helmets, time your tables.">
+<link rel="icon" href="../assets/rumi-mark.png"><link rel="stylesheet" href="../assets/site.css">
+<style>.job{display:none}.job.on{display:block}.card{margin:16px 0}.tabs{flex-wrap:wrap}.shots{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}.shots figure{margin:0;flex:1 1 150px;max-width:230px}.shots img{width:100%;border-radius:14px;display:block}.shots figcaption{font-size:14px;margin-top:6px}details summary{cursor:pointer;font-weight:700;min-height:44px;line-height:44px}.copy pre{padding-top:64px}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style></head><body><div class="wrap">
+<nav><a href="../"><img src="../assets/rumi-logo.png" alt="RUMI"></a><span class="sp"></span><a class="gh" href="https://github.com/gabrielteow-rumi/ai-workers">★ Star on GitHub</a></nav>
+<header><span class="eyebrow">Free guide · CCTV</span><h1>Six jobs for the CCTV you <span class="k">already own</span>.</h1><p class="lead">Your camera records everything and tells you nothing. Pick a job, copy the prompt, add a snapshot.</p></header>
+<section><div class="tabs" role="tablist"><button role="tab" data-j="cctv" aria-selected="false">Count the queue</button><button role="tab" data-j="refill" aria-selected="false">Spot empty shelves</button><button role="tab" data-j="night" aria-selected="false">Sort night alerts</button><button role="tab" data-j="till" aria-selected="false">Find missing cash</button><button role="tab" data-j="safety" aria-selected="false">Check helmets and vests</button><button role="tab" data-j="table" aria-selected="false">Time your tables</button></div><div class="job" id="job-cctv"><h2>See when to open the second counter</h2><p class="lead">Give it a few snapshots from your shop camera. It counts people and the queue, then writes up your day.</p>
+<div class="card"><h3>1. Get this ready</h3><p>One snapshot every 15 minutes, with the time showing on the picture.</p></div>
+<div class="card"><h3>2. Copy this into Claude</h3><p class="note">Send it as your first message, then add your photos. It also works in ChatGPT, Grok or any AI that reads pictures.</p><div class="copy"><pre id="p-cctv">You count people in my shop from camera snapshots.
+
+For each snapshot I send, reply with one table row: time, people in the picture, people waiting in line, not sure (yes/no and why).
+Count staff behind the counter separately and leave them out of the total.
+
+When I say &quot;write up the day&quot;, give me:
+1. The busiest time
+2. The longest line and when it happened
+3. The times when the line was longer than 5 people, so I know when to open the second counter
+Keep it under 100 words.
+
+Rules:
+- Count or describe people only. Never identify anyone, guess who they are, or describe their face, age, race or gender.
+- If something is blocked, blurry or cut off, say &quot;not sure&quot; and why. Never guess.
+- Only use what is in the picture. If a photo is missing, ask for it.</pre><button class="btn" data-c="p-cctv">Copy</button></div></div>
+<div class="card"><h3>3. Try it on our sample first</h3><div class="shots"><figure><a href="samples/queue.jpg" download><img src="samples/queue.jpg" alt="A busy counter" loading="lazy"></a><figcaption>A busy counter · tap to download</figcaption></figure></div><details><summary>See the right answer</summary><p>8 people in the shop, 6 of them in line. If your AI says 7 or 9, that&#x27;s normal: people stand in front of each other. Use it to spot busy times, not for exact numbers.</p></details></div></div><div class="job" id="job-refill"><h2>Find the gap before your customer does</h2><p class="lead">Show it your full shelf once. After that, every new photo gets compared with it.</p>
+<div class="card"><h3>1. Get this ready</h3><p>One photo of the shelf when it&#x27;s full, then a new one every hour from the same spot.</p></div>
+<div class="card"><h3>2. Copy this into Claude</h3><p class="note">Send it as your first message, then add your photos. It also works in ChatGPT, Grok or any AI that reads pictures.</p><div class="copy"><pre id="p-refill">You check my shop shelf for gaps.
+
+The first photo I send is the FULL shelf. Learn what goes where: product, row (count from the top), position.
+Every photo after that is the shelf now. Compare it with the full one and reply with a refill list:
+product, row and position, empty or running low, how many are missing.
+
+Put completely empty products first. If nothing is missing, reply &quot;Shelf OK&quot;.
+
+Rules:
+- Count or describe people only. Never identify anyone, guess who they are, or describe their face, age, race or gender.
+- If something is blocked, blurry or cut off, say &quot;not sure&quot; and why. Never guess.
+- Only use what is in the picture. If a photo is missing, ask for it.</pre><button class="btn" data-c="p-refill">Copy</button></div></div>
+<div class="card"><h3>3. Try it on our sample first</h3><div class="shots"><figure><a href="samples/shelf_full.jpg" download><img src="samples/shelf_full.jpg" alt="1. Full shelf" loading="lazy"></a><figcaption>1. Full shelf · tap to download</figcaption></figure><figure><a href="samples/shelf_now.jpg" download><img src="samples/shelf_now.jpg" alt="2. Shelf now" loading="lazy"></a><figcaption>2. Shelf now · tap to download</figcaption></figure></div><details><summary>See the right answer</summary><p>Sunny Jam is empty, row 2, middle. Everything else is still on the shelf.</p></details></div></div><div class="job" id="job-night"><h2>Get up for a person, not for a cat</h2><p class="lead">Your camera app already sends you snapshots. Ask one question about each.</p>
+<div class="card"><h3>1. Get this ready</h3><p>The motion snapshots your camera app sends you at night.</p></div>
+<div class="card"><h3>2. Copy this into Claude</h3><p class="note">Send it as your first message, then add your photos. It also works in ChatGPT, Grok or any AI that reads pictures.</p><div class="copy"><pre id="p-night">You sort night alerts from my shop camera.
+
+For each snapshot, answer one question first: is there a person in this picture?
+Reply in this format:
+PERSON: yes / no / not sure
+WHAT MOVED: a few words
+DO THIS: &quot;Look now&quot; for yes or not sure, &quot;Ignore&quot; for no
+
+When you are not sure, always say &quot;Look now&quot;.
+
+Rules:
+- Count or describe people only. Never identify anyone, guess who they are, or describe their face, age, race or gender.
+- If something is blocked, blurry or cut off, say &quot;not sure&quot; and why. Never guess.
+- Only use what is in the picture. If a photo is missing, ask for it.</pre><button class="btn" data-c="p-night">Copy</button></div></div>
+<div class="card"><h3>3. Try it on our sample first</h3><div class="shots"><figure><a href="samples/night_1.jpg" download><img src="samples/night_1.jpg" alt="Alert 1" loading="lazy"></a><figcaption>Alert 1 · tap to download</figcaption></figure><figure><a href="samples/night_2.jpg" download><img src="samples/night_2.jpg" alt="Alert 2" loading="lazy"></a><figcaption>Alert 2 · tap to download</figcaption></figure><figure><a href="samples/night_3.jpg" download><img src="samples/night_3.jpg" alt="Alert 3" loading="lazy"></a><figcaption>Alert 3 · tap to download</figcaption></figure></div><details><summary>See the right answer</summary><p>Alert 1: a cat, ignore. Alert 2: only the curtain, ignore. Alert 3: a person, look now.</p></details></div><p class="note"><b>Please read:</b> This does not replace your alarm or your security company. It can be wrong. If you think someone is inside, call the police and don&#x27;t go in alone.</p></div><div class="job" id="job-till"><h2>The till is short. Find out why before you blame anyone</h2><p class="lead">It puts your sales report, cash count and card total side by side, and shows the line that doesn&#x27;t fit.</p>
+<div class="card"><h3>1. Get this ready</h3><p>Photos of tonight&#x27;s sales report, your cash count, and the card machine&#x27;s settlement slip.</p></div>
+<div class="card"><h3>2. Copy this into Claude</h3><p class="note">Send it as your first message, then add your photos. It also works in ChatGPT, Grok or any AI that reads pictures.</p><div class="copy"><pre id="p-till">You match my shop&#x27;s closing numbers.
+
+I will send three things: the sales report, the cash count, and the card machine total (with its list of payments).
+1. Compare cash in the report with cash counted.
+2. Compare card in the report with the card machine.
+3. If one is short and the other is over by the same amount, look for a single sale that was typed under the wrong payment type. Show its time and amount.
+4. If you can&#x27;t explain a difference, say so.
+
+Reply with a small table (report, real, difference) and one sentence on the likely reason.
+
+Rules:
+- Only use the numbers I send. Ask me if a number is hard to read.
+- Never suggest that a person took money. Report the numbers only.</pre><button class="btn" data-c="p-till">Copy</button></div></div>
+<div class="card"><h3>3. Try it on our sample first</h3><div class="copy"><pre id="t-till">SALES REPORT (made-up shop)
+Cash: 09:12 $48.00 | 10:05 $120.00 | 11:40 $62.50 | 13:18 $95.00 | 15:02 $110.00 | 16:20 $74.50 | 17:42 $85.00 | 19:05 $45.00
+Cash total: $640.00
+Card: 09:45 $210.00 | 12:10 $185.00 | 14:33 $240.00 | 18:15 $280.00
+Card total: $915.00
+
+CASH COUNT (opening float already taken out)
+$100 x 5, $20 x 2, $10 x 1, $5 x 1 = $555.00
+
+CARD MACHINE
+09:45 $210.00 | 12:10 $185.00 | 14:33 $240.00 | 17:42 $85.00 | 18:15 $280.00
+Total: $1,000.00</pre><button class="btn" data-c="t-till">Copy</button></div><details><summary>See the right answer</summary><p>Cash is $85 down, card is $85 up. The 17:42 sale was paid by card and typed in as cash. Nothing is missing.</p></details></div></div><div class="job" id="job-safety"><h2>Check every person against every rule</h2><p class="lead">Write your floor rules once. Then send a photo of the floor whenever you want it checked.</p>
+<div class="card"><h3>1. Get this ready</h3><p>Your safety rules in plain words, and a snapshot of the floor every few minutes.</p></div>
+<div class="card"><h3>2. Copy this into Claude</h3><p class="note">Send it as your first message, then add your photos. It also works in ChatGPT, Grok or any AI that reads pictures.</p><div class="copy"><pre id="p-safety">You check photos of my factory floor against my safety rules.
+
+My rules:
+1. Helmet on
+2. Safety vest on
+3. Stay behind the yellow line
+(Change these to your own rules.)
+
+For each photo, go through every person from left to right. Reply with a table: person (left to right), helmet, vest, behind the line. Use OK, MISSING or NOT SURE.
+Under the table, list only what needs fixing now and where in the picture it is.
+
+Rules:
+- Count or describe people only. Never identify anyone, guess who they are, or describe their face, age, race or gender.
+- If something is blocked, blurry or cut off, say &quot;not sure&quot; and why. Never guess.
+- Only use what is in the picture. If a photo is missing, ask for it.</pre><button class="btn" data-c="p-safety">Copy</button></div></div>
+<div class="card"><h3>3. Try it on our sample first</h3><div class="shots"><figure><a href="samples/floor.jpg" download><img src="samples/floor.jpg" alt="The floor" loading="lazy"></a><figcaption>The floor · tap to download</figcaption></figure></div><details><summary>See the right answer</summary><p>4 people. One has no helmet, next to the conveyor. All four are wearing vests.</p></details></div><p class="note"><b>Please read:</b> This is an extra pair of eyes, not a safety system. It can miss things. Your supervisor still walks the floor, and your normal safety checks stay.</p></div><div class="job" id="job-table"><h2>See which table has waited the longest</h2><p class="lead">Number your tables on one picture. After that, each new snapshot updates the timers.</p>
+<div class="card"><h3>1. Get this ready</h3><p>One snapshot with your tables numbered, then a new one every 2 minutes with the time showing.</p></div>
+<div class="card"><h3>2. Copy this into Claude</h3><p class="note">Send it as your first message, then add your photos. It also works in ChatGPT, Grok or any AI that reads pictures.</p><div class="copy"><pre id="p-table">You watch waiting times in my restaurant from camera snapshots.
+
+The first picture shows my table numbers. Remember them.
+For each new snapshot, note the time, and for every table: empty, eating, plates empty, or hand up.
+Keep a running list of how long each table has had empty plates or a hand up with no staff next to it.
+
+When I ask &quot;who has waited the longest?&quot;, reply with the top 3 tables, how many minutes, and what they seem to be waiting for.
+
+Rules:
+- Count or describe people only. Never identify anyone, guess who they are, or describe their face, age, race or gender.
+- If something is blocked, blurry or cut off, say &quot;not sure&quot; and why. Never guess.
+- Only use what is in the picture. If a photo is missing, ask for it.</pre><button class="btn" data-c="p-table">Copy</button></div></div>
+<div class="card"><h3>3. Try it on our sample first</h3><div class="shots"><figure><a href="samples/tables_numbered.jpg" download><img src="samples/tables_numbered.jpg" alt="1. Table numbers" loading="lazy"></a><figcaption>1. Table numbers · tap to download</figcaption></figure><figure><a href="samples/tables_now.jpg" download><img src="samples/tables_now.jpg" alt="2. Now" loading="lazy"></a><figcaption>2. Now · tap to download</figcaption></figure></div><details><summary>See the right answer</summary><p>Table 6: the plates are gone, someone has a hand up, and nobody is serving them. With one snapshot it can&#x27;t know the minutes yet. Those come from sending more.</p></details></div></div></section>
+<section><h2>Before you use real photos</h2><div class="card"><ul><li>Put up a notice that says you have cameras and what you use them for. In Malaysia, the PDPA covers pictures of people.</li><li>Blur or crop faces if you can. None of these jobs need to know who someone is.</li><li>Send only the snapshots you need, and check your AI tool's privacy settings first.</li></ul></div></section>
+<section><h2>Want it to run by itself?</h2><p class="lead">With this guide, <b>you</b> still send the snapshots. To run on its own it also needs a link to your camera, a timer, a place to keep the counts, and a way to message your staff.</p><div class="row"><a class="btn" href="https://www.rumigroup.co">Let RUMI run it for you →</a><a class="btn ghost" href="https://github.com/gabrielteow-rumi/ai-workers/blob/main/docs/autopilot.md">The full list</a></div></section>
+<footer><img src="../assets/rumi-mark.png" alt=""><span>Made by <a href="https://www.rumigroup.co">RUMI</a>. Free and MIT licensed. Sample pictures are 3D scenes, with no real people or shops.</span></footer></div>
+<script>const ids=["cctv", "refill", "night", "till", "safety", "table"];function show(k,push){if(!ids.includes(k))k=ids[0];document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.j===k));document.querySelectorAll('.job').forEach(p=>p.classList.toggle('on',p.id==='job-'+k));if(push)history.replaceState(null,'','#'+k)}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>show(b.dataset.j,1));addEventListener('hashchange',()=>show(location.hash.slice(1).toLowerCase()));show(location.hash.slice(1).toLowerCase());
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=async()=>{const c=document.getElementById(b.dataset.c);try{await navigator.clipboard.writeText(c.textContent)}catch(x){const r=document.createRange();r.selectNodeContents(c);getSelection().removeAllRanges();getSelection().addRange(r);document.execCommand('copy')}b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy',1800)});</script></body></html>
