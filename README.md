@@ -48,6 +48,7 @@ New workers are added every day. ⭐ Star the repo to see them first.
 - [A shop that feels like a real shelf](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/shelf/): try the demo shop, then copy the prompt.
 - [Same street, 7 better words](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/melaka/): 7 prompts that turn a plain 3D street into a movie shot.
 - [A Penang night market in 7 words](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/penang/): 7 prompts that add stalls, neon, a crowd and a wet road.
+- [Same shop, 7 words later](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/makeover/): 7 prompts to see a new look for your shop before you renovate.
 
 ## AI updates
 
