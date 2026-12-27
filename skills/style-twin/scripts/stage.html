@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><title>new video</title><style>
+*{box-sizing:border-box;margin:0}html,body{height:100%;background:#000;overflow:hidden}
+#stage{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;transform-origin:0 0;font-family:"Bricolage Grotesque","Segoe UI",Inter,Arial,sans-serif}
+</style></head><body><div id="stage">
+<!-- your scene here. Everything must be drawn from render(t). No CSS transitions, no timers, no Math.random. -->
+</div><script>
+window.DURATION = 6;
+const $ = i => document.getElementById(i), clamp = x => x < 0 ? 0 : x > 1 ? 1 : x;
+const lin = (t, a, b) => clamp((t - a) / (b - a)), ease = x => 1 - (1 - clamp(x)) ** 3;
+const back = x => { x = clamp(x) - 1; return 1 + 2.9 * x ** 3 + 1.9 * x * x; };           // pops past its size, then settles
+const type = (s, t, a, b) => s.slice(0, Math.round(s.length * lin(t, a, b)));             // typing
+window.render = t => {
+  // set styles from t only, so any moment can be photographed
+};
+// plays and loops when a person opens the file; stands still when the script photographs it
+if (!new URLSearchParams(location.search).has('still')) { const s = $('stage'), fit = () => { const k = Math.min(innerWidth / 1080, innerHeight / 1920); s.style.transform = `translate(${(innerWidth - 1080 * k) / 2}px,${(innerHeight - 1920 * k) / 2}px) scale(${k})`; };
+  addEventListener('resize', fit); fit(); const t0 = performance.now(); (function go(n) { render(((n - t0) / 1000) % DURATION); requestAnimationFrame(go); })(t0); }
+</script></body></html>
