@@ -1,0 +1,10 @@
+{
+ "quiet_seconds": 300,
+ "phone": "",
+ "cameras": [
+  {"name": "Checkout", "what": "people", "source": "rtsp://USER:PASSWORD@192.168.1.20:554/PATH",
+   "count": ["person"], "alert": {"more_than": 5, "for_seconds": 10, "say": "{n} people at the checkout. Open another counter."}},
+  {"name": "Gate", "what": "people at night", "source": "rtsp://USER:PASSWORD@192.168.1.21:554/PATH",
+   "count": ["person"], "alert": {"more_than": 0, "for_seconds": 3, "between": ["22:00", "06:00"], "say": "{n} at the gate. Please take a look."}}
+ ]
+}
