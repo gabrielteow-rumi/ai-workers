@@ -39,6 +39,13 @@ def see(cfg, folder, cam, img):
     r = MODELS[name](img, imgsz=cam.get("size", 640), conf=cam.get("sure", .35), agnostic_nms=True, iou=.5, verbose=False)[0]
     return [(r.names[int(c)], *map(float, b)) for b, c in zip(r.boxes.xyxy.tolist(), r.boxes.cls.tolist())]
 
+def gaps(img, spots, dark=62, plain=7, part=.35):
+    """Shelf spots that look empty: mostly dark, plain and without colour. spots = [[left, top, right, bottom], ...] from 0 to 1."""
+    import cv2, numpy as np
+    h, w = img.shape[:2]; c = cv2.resize(img, (1280, round(1280 * h / w))); g = cv2.cvtColor(c, cv2.COLOR_BGR2GRAY); h, w = g.shape; colour = cv2.boxFilter(c.max(2) - c.min(2), -1, (23, 23))
+    busy = cv2.boxFilter(cv2.convertScaleAbs(cv2.Laplacian(cv2.GaussianBlur(g, (3, 3), 0), cv2.CV_16S)), -1, (23, 23)); empty = (busy < plain) & (cv2.boxFilter(g, -1, (23, 23)) < dark) & (colour < 40)
+    return [s for s in spots if (e := empty[int(s[1] * h):int(s[3] * h), int(s[0] * w):int(s[2] * w)]).size and e.mean() > part]
+
 def on_duty(rule, now=None):
     """between: ["22:00", "06:00"] = only at those hours. Works past midnight."""
     if not rule.get("between"): return True
@@ -58,10 +65,13 @@ def check(cfg, folder, cam, eye):
         if n in PEOPLE:
             p = (x2 - x1) * .1; a, b, c, d = int(max(0, x1 - p)), int(max(0, y1 - 8)), int(min(w, x2 + p)), int(min(h, y1 + max((y2 - y1) * .34, min(x2 - x1, y2 - y1) * .5)))
             if c - a > 3 and d - b > 3: img[b:d, a:c] = cv2.resize(cv2.resize(img[b:d, a:c], (4, 3), interpolation=cv2.INTER_AREA), (c - a, d - b))
-    mine = [f for f in found if f[0] in cam["count"] and cv2.pointPolygonTest(zone, ((f[1] + f[3]) / 2, f[4] - 2), False) >= 0]
+    if cam.get("spots"):                                  # shelf mode: count the empty spots, green = has stock
+        for x1, y1, x2, y2 in cam["spots"]: cv2.rectangle(img, (int(x1 * w), int(y1 * h)), (int(x2 * w), int(y2 * h)), (90, 220, 60), 2)
+        mine = [("gap", x1 * w, y1 * h, x2 * w, y2 * h) for x1, y1, x2, y2 in gaps(eye.frame, cam["spots"], cam.get("dark", 62), cam.get("plain", 7), cam.get("part", .35))]
+    else: mine = [f for f in found if f[0] in cam["count"] and cv2.pointPolygonTest(zone, ((f[1] + f[3]) / 2, f[4] - 2), False) >= 0]
     if cam.get("zone"): cv2.polylines(img, [zone.astype(int)], True, (77, 192, 255), 2)
     for i, (n, x1, y1, x2, y2) in enumerate(mine, 1):
-        cv2.rectangle(img, (int(x1), int(y1)), (int(x2), int(y2)), (90, 220, 60), 3); cv2.putText(img, str(i), (int(x1) + 5, int(y1) + 30), 0, 1, (255, 255, 255), 3)
+        cv2.rectangle(img, (int(x1), int(y1)), (int(x2), int(y2)), (60, 80, 255) if n == "gap" else (90, 220, 60), 3); cv2.putText(img, str(i), (int(x1) + 5, int(y1) + 30), 0, 1, (255, 255, 255), 3)
     n = len(mine); st.update(now=n, jpg=cv2.imencode(".jpg", img, [1, 80])[1].tobytes()); rule = cam.get("alert")
     if not rule: return
     hit = n > rule["more_than"] and on_duty(rule); st["since"] = (st.get("since") or time.time()) if hit else None

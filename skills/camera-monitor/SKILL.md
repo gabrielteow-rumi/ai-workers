@@ -1,6 +1,6 @@
 ---
 name: camera-monitor
-description: Build the user their own camera monitor from the CCTV they already have. It runs on their computer, shows every camera on one page, counts what they choose and alerts them by their own rules. Use when someone wants smarter CCTV, a people or parcel or vehicle counter, a queue alert, an after-hours alert, or asks to set up or change their camera monitor.
+description: Build the user their own camera monitor from the CCTV they already have. It runs on their computer, shows every camera on one page, counts what they choose and alerts them by their own rules. Use when someone wants smarter CCTV, a people or parcel or vehicle counter, a queue alert, an empty shelf alert, a helmet or forklift count, an after-hours alert, or asks to set up or change their camera monitor.
 ---
 
 # Camera monitor
@@ -27,6 +27,8 @@ No camera yet? A video file path works as a `source`, so they can try it first.
 - The normal model (`yolo11s.pt`) knows people, cars, trucks, buses, motorcycles, bicycles, cats, dogs, bags, bottles, chairs and similar everyday things.
 - For parcels, helmets and other things, set `"model": "yoloe-11s-seg-pf.pt"` and `"sure": 0.25` on that camera, then run `names` again. Its words can be odd ("storage box", "carton"): list every name it uses for the thing.
 - `zone` counts only inside an area: points from 0 to 1, `[[0,0.3],[1,0.3],[1,1],[0,1]]`. Things count when their bottom centre is inside.
+- A forklift is usually counted as `truck` by the normal model. `safety vest` and `helmet` need the second model. One camera uses one model.
+- **Empty shelf spots:** set `spots` instead of `count`: boxes from 0 to 1, `[[left, top, right, bottom], ...]`, one for each place that must stay full. The number shown is how many look empty (dark, plain, no colour). Look at a still picture with the user, mark the spots together, then test each one full and empty. If it is wrong, change `dark` (62), `plain` (7) or `part` (0.35). It works on a fixed camera with a dark shelf back. On bright or white shelf backs it often does not, so say so.
 - `"size": 960` helps with small or far things and is slower.
 - Then run it, open the page together, and compare the count with what they can see. Fix `sure`, `zone` or `size` until it is close. Tell them it can still miscount.
 
@@ -34,6 +36,8 @@ No camera yet? A video file path works as a `source`, so they can try it first.
 Each camera can have one `alert`: `more_than`, `for_seconds` (how long before it counts), `say` (`{n}` becomes the number) and optional `between`: `["22:00","06:00"]`. `quiet_seconds` is the wait before the same camera may alert again. A camera that goes dark for `offline_seconds` (60) also sends an alert.
 
 **Alerts on the phone** are optional and send words and numbers only, never a picture. The simple free way is the ntfy app: pick a long random topic name, subscribe to it in the app, and put `https://ntfy.sh/<topic>` in `phone`. Explain that anyone who knows the topic name can read the messages, so it must be long and random and `say` must hold nothing private. Ask before turning it on.
+
+**Queue next to sales:** the monitor saves one line a minute in `counts.csv`. If the user gives you a sales report by hour, put the average people count beside the receipts for each hour, and show where the queue grows and sales do not. The camera counts people, not customers who left, so do not claim lost sales as a number.
 
 ## 5. Run it
 `python S/app.py run`, then open http://localhost:8790. Only that computer can open the page. Offer to start it when the computer starts, and set that up only if they say yes. The computer must stay on and awake.
