@@ -45,6 +45,8 @@ New workers are added every day. ⭐ Star the repo to see them first.
 
 ## Built with Claude
 
+- [Fruitlings](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/battle/): a small creature-catching game made by AI. Play it, then copy the prompt.
+- [Why people come back](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/feel/): three tiny touches for any app, with an example app and the prompt.
 - [Your shop, as a game](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/game/): type your shop's name and play, then copy the prompt and build your own.
 - [Build your own smart CCTV](https://gabrielteow-rumi.github.io/ai-workers/cctv/build/): turn the cameras you already have into your own monitoring system, running on your computer. [The code](skills/camera-monitor).
 - [A shop that feels like a real shelf](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/shelf/): try the demo shop, then copy the prompt.

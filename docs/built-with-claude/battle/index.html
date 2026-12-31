@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fruitlings: a game AI made · free, built with Claude</title><meta name="description" content="Walk around, meet wild fruit, fight and catch. Free to play in your browser."><meta property="og:title" content="Fruitlings: a game AI made"><meta property="og:description" content="Walk around, meet wild fruit, fight and catch. Free to play in your browser."><meta property="og:image" content="https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/battle/cover.jpg">
+<link rel="icon" href="../../assets/rumi-mark.png"><link rel="stylesheet" href="../../assets/site.css"><style>
+body{background:#dff4ff;color:#14162b}.wrap{max-width:980px}h1 em{font-style:normal;color:#d63c08}.lead,.eyebrow,.note,footer{color:#3b4060}section{border-color:#14162b22}.btn{background:#d63c08;color:#fff}.btn.ghost{background:#fff;color:#14162b;border-color:#14162b}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:44px;align-items:center;padding-bottom:46px}video{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:26px;display:block;border:5px solid #14162b;background:#8fdcff}
+form{background:#fff;border:3px solid #14162b;border-radius:24px;padding:20px;margin-top:22px}label{display:block;font:600 16px Inst;margin:0 0 6px}input{width:100%;box-sizing:border-box;font:600 20px Inst;padding:12px 14px;min-height:50px;border:2px solid #14162b;border-radius:14px;margin-bottom:14px;background:#fff;color:#14162b}form .row{margin:4px 0 0}#said{min-height:22px;margin:10px 0 0;font:600 15px Inst;color:#3b4060;overflow-wrap:anywhere}
+.step{background:#fff;border:1px solid #14162b22;border-radius:26px;padding:22px;margin-top:22px}.step h3{font-size:30px;margin-top:4px}.step p{margin:8px 0;color:#3b4060}.tp{font:600 14px Inst;letter-spacing:.06em;color:#b93205}pre{background:#14162b;color:#fff;padding-top:62px;max-height:none;overflow-wrap:anywhere;white-space:pre-wrap}.copy{margin-top:14px}.copy .btn{min-height:44px;background:#ffd23f;color:#14162b}.card{background:#fff;color:#14162b}.card li{margin:8px 0}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);gap:26px}.hero video{max-width:280px;margin:0 auto}}body{background:#e9f7d2}h1 em{color:#c2410c}</style></head><body><div class="wrap">
+<nav><a href="../../"><img src="../../assets/rumi-logo.png" alt="RUMI"></a><span class="sp"></span><a class="gh" href="https://github.com/gabrielteow-rumi/ai-workers">★ Star on GitHub</a></nav>
+<header class="hero"><div><span class="eyebrow">Free · Built with Claude</span><h1>AI made<br><em>this whole game.</em></h1><p class="lead">Walk through the village, meet a wild fruit, fight it, then catch it. It opens in your phone's browser, with nothing to install.</p><div class="row"><a class="btn" href="play/">Play Fruitlings →</a><a class="btn ghost" href="#make">Make your own</a></div></div>
+<video src="clip.mp4" poster="clip.jpg" muted loop playsinline preload="none" width="540" height="960" aria-label="Walk around, meet wild fruit, fight and catch. Free to play in your browser."></video></header>
+<section id="make"><h2>Make your own</h2><p class="lead">Paste this into Claude and change the parts in [brackets].</p><article class="step"><div class="tp">PROMPT 1</div><h3>Make your own creature game</h3><p>Claude Code is best for this, because it can test the game itself. A normal Claude chat can also write it.</p><div class="copy"><button class="btn" data-c="p0">Copy</button><pre id="p0" tabindex="0">Make me a small 3D creature-catching game in one HTML file that runs in a phone browser. Invent everything: my own creatures, names, moves, map and art. Do not use characters, names, music or designs from any existing game.
+
+My world: [a small village with a coffee shop, paths and tall grass]
+My creatures: [fruit with faces: a spiky durian, a hairy rambutan, a pineapple, a coconut]
+What I catch them with: [a woven basket]
+
+The game:
+- I walk with a joystick on a phone, or arrow keys on a computer. My first creature follows me.
+- Walking in tall grass sometimes starts a battle. Show a big close-up of the wild creature first.
+- Battles take turns. I have 4 moves with funny names. Some moves work better on some creatures. Both sides have a health bar.
+- When the wild creature is tired I can throw the basket. It wobbles three times, then I catch it or it jumps out.
+- A caught creature follows me in a line. If I lose, I wake up at the coffee shop with full health.
+- Bright, chunky, friendly 3D drawn in code. No pictures to download. Load three.js from a CDN link.
+
+Before you say it&#x27;s done, test it yourself if you can run code: walk into things, win a battle, lose a battle, catch one, fail to catch one. Take pictures at phone size and check nothing covers the buttons. Fix what fails, and tell me what you couldn&#x27;t test.</pre></div></article><article class="step"><div class="tp">PROMPT 2</div><h3>Or start from ours</h3><p>Quicker: <a href="fruitlings.html" download>download our finished game</a> (one file), give it to Claude Code, then paste this.</p><div class="copy"><button class="btn" data-c="p1">Copy</button><pre id="p1" tabindex="0">This is a finished game in one HTML file. Keep how it plays. Change it for me:
+
+- The shop sign should say: [your shop name]
+- Add one new creature: [a grumpy mangosteen], with 4 funny moves
+- Change the village to look like: [my town at sunset]
+
+Show me the new file. Then tell me how to test it on my phone.</pre></div></article></section>
+<section><h2>What to expect</h2><div class="card"><ul style="padding-left:20px;margin:0"><li><b>Yours won't look exactly like ours.</b> We went back and forth with Claude, fixing and testing. Prompt 1 is that work written as one message. We have not yet tried it on a fresh Claude.</li><li><b>Something will be off at first.</b> Say what you see: "The basket went through the pineapple." Claude fixes it.</li><li><b>Make your own characters.</b> Famous game characters belong to their owners, so don't publish a game that uses them.</li></ul></div></section>
+<section><h2>Want a game for your shop?</h2><div class="row"><a class="btn" href="https://www.rumigroup.co">Let RUMI build it for you →</a></div></section>
+<footer><img src="../../assets/rumi-mark.png" alt=""><span>Made by <a href="https://www.rumigroup.co">RUMI</a>. Free and MIT licensed. Uses <a href="https://threejs.org">three.js</a> (MIT). Fruitlings is an original game, not connected to any other game or company.</span></footer></div><script>const $=i=>document.getElementById(i);const v=document.querySelector('video');if(!matchMedia('(prefers-reduced-motion:reduce)').matches)new IntersectionObserver(x=>x[0].isIntersecting?v.play().catch(()=>{}):v.pause()).observe(v);v.onclick=()=>v.paused?v.play():v.pause();
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=async()=>{const c=$(b.dataset.c);try{await navigator.clipboard.writeText(c.textContent)}catch(x){const r=document.createRange();r.selectNodeContents(c);getSelection().removeAllRanges();getSelection().addRange(r);document.execCommand('copy')}b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy',1800)});</script></body></html>
