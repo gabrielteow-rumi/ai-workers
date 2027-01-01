@@ -45,6 +45,9 @@ New workers are added every day. ⭐ Star the repo to see them first.
 
 ## Built with Claude
 
+- [Kick Off, a football game](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/football/): Last minute, one all. Beat two defenders and score. Play it, then copy the prompt.
+- [The Last King, a hero game](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/doomsday/): Four heroes, twenty five seconds, one giant king. Play it, then copy the prompt.
+- [The Last Dumpling, a horror game](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/dumpling/): You are the food, and everyone is hungry. Play it, then copy the prompt.
 - [Fruitlings](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/battle/): a small creature-catching game made by AI. Play it, then copy the prompt.
 - [Why people come back](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/feel/): three tiny touches for any app, with an example app and the prompt.
 - [Your shop, as a game](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/game/): type your shop's name and play, then copy the prompt and build your own.

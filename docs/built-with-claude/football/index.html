@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kick Off: a football game made with Claude · free, built with Claude</title><meta name="description" content="Last minute, one all. Beat two defenders and score. Free to play in your browser."><meta property="og:title" content="Kick Off: a football game made with Claude"><meta property="og:description" content="Last minute, one all. Beat two defenders and score. Free to play in your browser."><meta property="og:image" content="https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/football/cover.jpg">
+<link rel="icon" href="../../assets/rumi-mark.png"><link rel="stylesheet" href="../../assets/site.css"><style>
+body{background:#dff4ff;color:#14162b}.wrap{max-width:980px}h1 em{font-style:normal;color:#d63c08}.lead,.eyebrow,.note,footer{color:#3b4060}section{border-color:#14162b22}.btn{background:#d63c08;color:#fff}.btn.ghost{background:#fff;color:#14162b;border-color:#14162b}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:44px;align-items:center;padding-bottom:46px}video{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:26px;display:block;border:5px solid #14162b;background:#8fdcff}
+form{background:#fff;border:3px solid #14162b;border-radius:24px;padding:20px;margin-top:22px}label{display:block;font:600 16px Inst;margin:0 0 6px}input{width:100%;box-sizing:border-box;font:600 20px Inst;padding:12px 14px;min-height:50px;border:2px solid #14162b;border-radius:14px;margin-bottom:14px;background:#fff;color:#14162b}form .row{margin:4px 0 0}#said{min-height:22px;margin:10px 0 0;font:600 15px Inst;color:#3b4060;overflow-wrap:anywhere}
+.step{background:#fff;border:1px solid #14162b22;border-radius:26px;padding:22px;margin-top:22px}.step h3{font-size:30px;margin-top:4px}.step p{margin:8px 0;color:#3b4060}.tp{font:600 14px Inst;letter-spacing:.06em;color:#b93205}pre{background:#14162b;color:#fff;padding-top:62px;max-height:none;overflow-wrap:anywhere;white-space:pre-wrap}.copy{margin-top:14px}.copy .btn{min-height:44px;background:#ffd23f;color:#14162b}.card{background:#fff;color:#14162b}.card li{margin:8px 0}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);gap:26px}.hero video{max-width:280px;margin:0 auto}}body{background:#e4f3ff}h1 em{color:#c2410c}</style></head><body><div class="wrap">
+<nav><a href="../../"><img src="../../assets/rumi-logo.png" alt="RUMI"></a><span class="sp"></span><a class="gh" href="https://github.com/gabrielteow-rumi/ai-workers">★ Star on GitHub</a></nav>
+<header class="hero"><div><span class="eyebrow">Free · Built with Claude</span><h1>Build your own<br><em>football game.</em></h1><p class="lead">Last minute, one all, and the ball is yours. Play ours first, then copy the prompt and make your own. It opens in your phone's browser, with nothing to install.</p><div class="row"><a class="btn" href="play/">Play Kick Off →</a><a class="btn ghost" href="#make">Make your own</a></div></div>
+<video src="clip.mp4" poster="clip.jpg" muted loop playsinline preload="none" width="540" height="960" aria-label="Last minute, one all. Beat two defenders and score. Free to play in your browser."></video></header>
+<section id="make"><h2>Make your own</h2><p class="lead">Paste this into Claude and change the parts in [brackets].</p><article class="step"><div class="tp">PROMPT 1</div><h3>Make your own football game</h3><p>Claude Code is best for this, because it can test the game itself. A normal Claude chat can also write it.</p><div class="copy"><button class="btn" data-c="p0">Copy</button><pre id="p0" tabindex="0">Make me a small 3D football game in a blocky, toy-like style. Invent everything: my own team, players, shirts and stadium. No real clubs, players, badges or music, and nothing copied from another game.
+
+My team: [orange and white stripes, called RUM]
+The other team: [all black, called REX]
+The stadium: [full of blocky fans, bright daylight]
+
+The game:
+- It is the last minute and the score is 1-1. I start with the ball near halfway. The camera follows behind me.
+- Phone: a joystick on the left, and SHOOT, PASS and RUN buttons on the right. Computer: arrow keys, A, S and D.
+- Two defenders slide at me, one after the other. If I steer sideways in time they miss, and the game says SKILL! If they touch the ball I lose.
+- PASS plays a quick one-two with a team mate.
+- Hold SHOOT to fill a power bar, let go to shoot. Too little power is saved. The middle scores. Too much hits the crossbar.
+- If it hits the crossbar, the ball drops back in slow motion and I get one chance: tap SHOOT at the right moment for an overhead kick.
+- A goal shows the net moving, the crowd jumping and a big GOAL! Then a You Win card.
+
+How it should work:
+- One HTML file that runs in a phone browser. Load three.js from a CDN link. Draw everything in code: no pictures to download.
+- Aim for 30 frames a second on a normal phone. If it runs slowly, draw fewer pixels by itself.
+- A Play button first, a clear lose screen that says why, and one tap to try again.
+
+Before you say it&#x27;s done, test it yourself if you can run code: get tackled, shoot too soft, score, hit the crossbar, and score the overhead kick. Take pictures at phone size and check nothing covers the buttons. Fix what fails, and tell me what you couldn&#x27;t test.</pre></div></article><article class="step"><div class="tp">PROMPT 2</div><h3>Or start from ours</h3><p>Quicker: <a href="football-game.html" download>download our finished game</a> (one file), give it to Claude Code, then paste this.</p><div class="copy"><button class="btn" data-c="p1">Copy</button><pre id="p1" tabindex="0">This is a finished football game in one HTML file. The code is in the script blocks: &quot;game&quot; is the rules and the picture, &quot;cast&quot; is the players and the stadium. Keep how it plays. Change it for me:
+
+- My team is called: [3 letters], and the shirts are: [blue with a yellow stripe]
+- The boards around the pitch should say: [my shop name]
+- Make it harder: [add a third defender]
+
+Test it, show me the new file, then tell me how to open it on my phone.</pre></div></article></section>
+<section><h2>What to expect</h2><div class="card"><ul style="padding-left:20px;margin:0"><li><b>Yours won't look exactly like ours.</b> We went back and forth with Claude, fixing and testing. Prompt 1 is that work written as one message. We have not yet tried it on a fresh Claude.</li><li><b>Something will be off at first.</b> Say what you see: "The goalkeeper dives the wrong way." Claude fixes it.</li><li><b>What free means.</b> The game, the prompts and our code are free. Claude's free plan has a limit on how much you can use it, so a big game may take more than one sitting.</li><li><b>There is no sound in our version yet.</b> Ask Claude to add it to yours.</li></ul></div></section>
+<section><h2>Want a game for your brand?</h2><div class="row"><a class="btn" href="https://www.rumigroup.co">Let RUMI build it for you →</a></div></section>
+<footer><img src="../../assets/rumi-mark.png" alt=""><span>Made by <a href="https://www.rumigroup.co">RUMI</a>. Free and MIT licensed. Uses <a href="https://threejs.org">three.js</a> (MIT). Kick Off is an original game. Not connected to FIFA, EA or Roblox.</span></footer></div><script>const $=i=>document.getElementById(i);const v=document.querySelector('video');if(!matchMedia('(prefers-reduced-motion:reduce)').matches)new IntersectionObserver(x=>x[0].isIntersecting?v.play().catch(()=>{}):v.pause()).observe(v);v.onclick=()=>v.paused?v.play():v.pause();
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=async()=>{const c=$(b.dataset.c);try{await navigator.clipboard.writeText(c.textContent)}catch(x){const r=document.createRange();r.selectNodeContents(c);getSelection().removeAllRanges();getSelection().addRange(r);document.execCommand('copy')}b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy',1800)});</script></body></html>
