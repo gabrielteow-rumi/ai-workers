@@ -45,6 +45,7 @@ New workers are added every day. ⭐ Star the repo to see them first.
 
 ## Built with Claude
 
+- [Flap River, an old game rebuilt](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/flappy/): See what 8 prompts do to it. Play it, then copy them.
 - [Kick Off, a football game](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/football/): Last minute, one all. Beat two defenders and score. Play it, then copy the prompt.
 - [The Last King, a hero game](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/doomsday/): Four heroes, twenty five seconds, one giant king. Play it, then copy the prompt.
 - [The Last Dumpling, a horror game](https://gabrielteow-rumi.github.io/ai-workers/built-with-claude/dumpling/): You are the food, and everyone is hungry. Play it, then copy the prompt.
